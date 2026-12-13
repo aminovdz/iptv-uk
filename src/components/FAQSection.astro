@@ -2,10 +2,18 @@
 // src/components/FAQSection.astro
 import { HelpCircle, ChevronDown, MessageCircle } from 'lucide-astro';
 
-const faqs = [
+interface Props {
+  faqs?: Array<{ question: string; answer: string }>;
+}
+
+const defaultFaqs = [
   {
     question: "Is British IPTV compatible with my Amazon Firestick or Smart TV?",
     answer: "Yes, 100%. Our service works smoothly on all generations of the Amazon Fire TV Stick, Smart TVs running Samsung Tizen, LG webOS, or Android TV, as well as Apple TV, iPhone, iPad, Android mobile, and Windows/Mac PCs. You can use standard players like TiviMate, IPTV Smarters Pro, or IBO Player."
+  },
+  {
+    question: "Do I get a free premium media player with my subscription?",
+    answer: "Yes! Every 12-Month VIP Pass (£47) includes a complimentary premium player license (TiviMate Premium or IBO Player, worth £25) fully activated at zero additional cost."
   },
   {
     question: "Can I watch Saturday 3PM Premier League matches without blackouts?",
@@ -32,6 +40,8 @@ const faqs = [
     answer: "We provide a strict 24-Hour Money-Back Guarantee. If our technical support team is unable to resolve your connection issues within 24 hours of your initial activation, you will receive a full refund."
   }
 ];
+
+const faqs = Astro.props.faqs && Astro.props.faqs.length > 0 ? Astro.props.faqs : defaultFaqs;
 ---
 
 <section id="faq" class="py-24 bg-[#00102e] text-white relative overflow-hidden border-b border-blue-900/40">

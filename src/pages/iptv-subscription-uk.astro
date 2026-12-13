@@ -1,11 +1,8 @@
 ---
 // src/pages/iptv-subscription-uk.astro
-// High-intent transactional SEO page for "iptv subscription uk"
+// Bespoke high-intent transactional hub targeting "iptv subscription", "uk iptv subscription", "iptv subscription uk", and "united kingdom iptv"
 import Layout from '../layouts/Layout.astro';
 import StickyHeader from '../components/StickyHeader.astro';
-import Hero from '../components/Hero.astro';
-import LiveScores from '../components/LiveScores.astro';
-import FeatureGrid from '../components/FeatureGrid.astro';
 import Pricing from '../components/Pricing.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 import SupportedDevices from '../components/SupportedDevices.astro';
@@ -16,22 +13,30 @@ import ContactForm from '../components/ContactForm.astro';
 import Footer from '../components/Footer.astro';
 import { currentYear } from '../utils/year';
 
-const title = `IPTV Subscription UK (${currentYear}) | Buy Premium 4K IPTV from £7/Mo`;
-const description = `⚡ Free 24h Trial • Looking to buy the best IPTV subscription in the UK in ${currentYear}? 99.9% uptime, Anti-Freeze™ 9.0, 4K sports & instant WhatsApp activation. Plans from £7 to £47.`;
-const keywords = `iptv subscription uk, buy iptv uk, best iptv subscription uk ${currentYear}, premium iptv uk, cheap iptv uk, uk iptv subscription 12 months, british iptv uk`;
+const title = `IPTV Subscription UK (${currentYear}) | Best United Kingdom IPTV Plans from £7/Mo`;
+const description = `⚡ Free 24H Trial • Compare UK IPTV subscription plans for ${currentYear}. Stream 4K UHD 60FPS sports, Saturday 3PM football & UK TV with Anti-Freeze™ 9.0. Instant WhatsApp activation from £7/mo or £47/yr.`;
+const keywords = `iptv subscription, uk iptv subscription, iptv subscription uk, united kingdom iptv, buy iptv uk, best iptv subscription uk ${currentYear}, 12 month iptv uk, british iptv`;
 
 const subFaqs = [
   {
-    question: "What is included with a British IPTV subscription?",
-    answer: "Every subscription includes access to full 4K and FHD live sports feeds, 60fps frame rates, Saturday 3PM fixtures, complete UK entertainment networks, cinema releases, a full 7-day EPG electronic TV guide, and 24/7 WhatsApp priority support."
+    question: "What is included in a British IPTV subscription in the UK?",
+    answer: "Every UK IPTV subscription includes 4K UHD and 60FPS Full HD live sports feeds, Saturday 3PM Premier League fixtures, all UK entertainment and cinema channels, 40,000+ VOD titles, a 7-day rolling EPG TV guide, Anti-Freeze™ 9.0 stability, and 24/7 WhatsApp support."
   },
   {
-    question: "How long does activation take after I buy an IPTV subscription?",
-    answer: "Activation is virtually instantaneous. Within 60 to 90 seconds of payment confirmation, your M3U playlist URL and Xtream Codes API credentials are sent directly to your WhatsApp and email."
+    question: "How much does a UK IPTV subscription cost?",
+    answer: "Flexible no-contract passes start at £7 for 1 month, £16 for 3 months, £27 for 6 months, and £47 for a full 12-month VIP pass (£3.91/month). The 12-month plan also includes a free premium player license (TiviMate or IBO Player worth £25)."
   },
   {
-    question: "Can I pay for a 12-Month plan and get the Best Value rate?",
-    answer: "Yes, our 12-Month Plan is our most popular package at just £47 (equivalent to only £3.91/month). It comes bundled with a FREE Premium Player license (TiviMate / IBO Player worth £25) and a strict 24-Hour Money-Back Guarantee."
+    question: "How fast is activation after buying an IPTV subscription?",
+    answer: "Activation takes 60 to 90 seconds. Once confirmed, our automated provisioning system sends your Xtream Codes API credentials and M3U playlist link directly to your WhatsApp and email."
+  },
+  {
+    question: "Will my UK IPTV subscription work on BT, Sky, Virgin Media, and EE broadband?",
+    answer: "Yes. Our United Kingdom IPTV server cluster uses dynamic IP rotation and Anti-Freeze™ 9.0 routing to bypass routine ISP match-day throttling across BT, Virgin Media, Sky Broadband, EE, TalkTalk, and Hyperoptic without requiring a VPN in most households."
+  },
+  {
+    question: "Can I test the UK IPTV subscription before paying?",
+    answer: "Yes — we provide a 100% free 24-hour trial with zero credit card required so you can verify 4K stream speed, EPG accuracy, and channel stability on your Firestick or Smart TV before ordering."
   }
 ];
 ---
@@ -46,15 +51,151 @@ const subFaqs = [
   <StickyHeader />
 
   <main class="flex-grow">
-    <Hero />
-    <LiveScores />
-    <FeatureGrid />
+    <!-- Bespoke UK IPTV Subscription Hero -->
+    <section class="relative pt-24 pb-20 sm:pt-32 sm:pb-24 bg-gradient-to-b from-[#00102e] via-[#050814] to-[#050814] text-white overflow-hidden border-b border-blue-900/40">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[780px] h-[420px] bg-gradient-to-tr from-[#C8102E]/20 to-[#012169]/35 blur-[130px] pointer-events-none rounded-full"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-black uppercase tracking-widest mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          United Kingdom IPTV • Instant 90-Second Activation
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-[1.08]">
+          Best <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-300 to-blue-400">IPTV Subscription UK</span> ({currentYear}) <br class="hidden sm:inline" />
+          Zero-Contract 4K Plans from £7/Mo
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-blue-100/90 max-w-3xl mx-auto leading-relaxed font-medium">
+          Choose a reliable <strong>UK IPTV subscription</strong> built specifically for United Kingdom broadband networks. Enjoy 99.9% uptime, 60FPS 4K live sports, full 7-day EPG, and instant setup on Firestick, Samsung, LG, and Apple TV.
+        </p>
+
+        <!-- AI Overview / Quick Answer Box -->
+        <div class="mt-8 max-w-3xl mx-auto text-left p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-blue-400/25 backdrop-blur-md">
+          <p class="text-xs font-black uppercase tracking-widest text-blue-300 mb-2">Quick Answer — UK IPTV Subscription ({currentYear})</p>
+          <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+            A <strong>British IPTV subscription</strong> gives UK households instant access to live 4K UHD sports, Saturday 3PM Premier League fixtures, UK entertainment channels, and 40,000+ VOD titles from <strong>£7/month</strong> or <strong>£47/year</strong> (saving over £970/year vs legacy cable). Every plan activates in under 90 seconds via Xtream Codes or M3U with a free 24-hour trial available.
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a 
+            href="#pricing" 
+            class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-[#C8102E] to-blue-600 text-white font-black text-base hover:from-red-500 hover:to-blue-500 transition-all shadow-xl shadow-red-900/40"
+          >
+            Compare UK Subscription Plans &rarr;
+          </a>
+          <a 
+            href="/free-iptv-trial-uk/" 
+            class="w-full sm:w-auto px-7 py-4 rounded-xl bg-[#25D366] text-black font-black text-base hover:bg-[#1fb355] transition-all shadow-lg"
+          >
+            Claim 24-Hour Free Trial First
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Plan Comparison Table (Targets AI Overviews & Commercial Intent) -->
+    <section class="py-16 bg-[#070B17] border-b border-white/5">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+            United Kingdom IPTV Subscription Breakdown
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-gray-400">
+            All passes include identical 4K UHD 60FPS server priority, full UK channel lineup, and 24/7 WhatsApp support.
+          </p>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-white/10 bg-[#0B1121]">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-white/10 bg-white/[0.03] text-xs uppercase tracking-wider text-blue-300">
+                <th class="py-4 px-5 font-black">UK Plan</th>
+                <th class="py-4 px-5 font-black">Total Cost</th>
+                <th class="py-4 px-5 font-black">Monthly Equivalent</th>
+                <th class="py-4 px-5 font-black">Bonus Included</th>
+                <th class="py-4 px-5 font-black">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5 text-gray-200">
+              <tr class="bg-emerald-950/20">
+                <td class="py-4 px-5 font-black text-white">12-Month VIP Pass</td>
+                <td class="py-4 px-5 font-black text-emerald-400">£47</td>
+                <td class="py-4 px-5">£3.91 / mo</td>
+                <td class="py-4 px-5 text-emerald-300 font-semibold">Free TiviMate / IBO License (£25 value)</td>
+                <td class="py-4 px-5 text-gray-300">Full Premier League season &amp; maximum savings</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">6-Month Pass</td>
+                <td class="py-4 px-5 font-bold">£27</td>
+                <td class="py-4 px-5">£4.50 / mo</td>
+                <td class="py-4 px-5 text-gray-400">24/7 WhatsApp Setup Help</td>
+                <td class="py-4 px-5 text-gray-300">Half-season sports &amp; family streaming</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">3-Month Pass</td>
+                <td class="py-4 px-5 font-bold">£16</td>
+                <td class="py-4 px-5">£5.33 / mo</td>
+                <td class="py-4 px-5 text-gray-400">Instant Xtream Codes + M3U</td>
+                <td class="py-4 px-5 text-gray-300">Short-term tournament coverage</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">1-Month Pass</td>
+                <td class="py-4 px-5 font-bold">£7</td>
+                <td class="py-4 px-5">£7.00 / mo</td>
+                <td class="py-4 px-5 text-gray-400">Zero-contract trial upgrade</td>
+                <td class="py-4 px-5 text-gray-300">Testing full month performance</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Pricing Cards -->
     <Pricing />
+
+    <!-- UK Broadband & ISP Compatibility Section -->
+    <section class="py-16 bg-[#050814] border-b border-white/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+            Engineered for United Kingdom Broadband Networks
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-gray-400 max-w-2xl mx-auto">
+            Unlike generic overseas resellers that buffer at 3PM on Saturdays, our London &amp; Manchester edge nodes route cleanly across every major UK ISP.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <h3 class="text-lg font-black text-white mb-2">BT, EE &amp; Openreach Fibre</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">
+              Dynamic routing bypasses peak-hour traffic shaping so raw 60FPS football streams stay locked without frame drops on BT Smart Hub and EE routers.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <h3 class="text-lg font-black text-white mb-2">Virgin Media &amp; Sky Broadband</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">
+              Anti-Freeze™ 9.0 automatically switches edge CDN hops during major derbies. Need extra privacy? Read our <a href="/guides/stop-isp-blocking-iptv-uk/" class="text-blue-400 underline hover:text-white">UK ISP block bypass guide</a>.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <h3 class="text-lg font-black text-white mb-2">Firestick &amp; Smart TV Ready</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">
+              Every UK IPTV subscription works on <a href="/iptv-firestick-uk/" class="text-blue-400 underline hover:text-white">Amazon Firestick 4K</a>, Samsung Tizen, LG webOS, Apple TV, and Android boxes via <a href="/guides/tivimate-best-settings/" class="text-blue-400 underline hover:text-white">TiviMate</a> or IBO Player.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <ReferralBanner />
     <ProcessSteps />
     <SupportedDevices />
     <UserReviewsSection />
-    <FAQSection />
+    <FAQSection faqs={subFaqs} />
     <ContactForm />
   </main>
 

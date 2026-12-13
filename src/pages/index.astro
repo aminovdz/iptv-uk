@@ -17,9 +17,9 @@ import ContactForm from '../components/ContactForm.astro';
 import Footer from '../components/Footer.astro';
 import { currentYear } from '../utils/year';
 
-const title = `British IPTV™ - Official #1 Best IPTV UK Provider (${currentYear}) | 4K UHD Streams`;
-const description = `⚡ Free 24H Trial • Experience the UK's #1 rated British IPTV service with 99.9% uptime, Anti-Freeze™ 9.0, live 3PM Premier League football & instant WhatsApp activation from £7/mo.`;
-const keywords = "british iptv, britishiptv, british iptv uk, royal british iptv uk, iptv british, best iptv uk, iptv subscription uk, buy iptv uk, iptv provider uk, iptv firestick uk, 4k iptv stream uk, premier league iptv";
+const title = `British IPTV™ - #1 Best IPTV UK & United Kingdom IPTV Provider (${currentYear})`;
+const description = `⚡ Free 24H Trial • Experience the UK's #1 rated British IPTV & United Kingdom IPTV subscription. 99.9% uptime, Anti-Freeze™ 9.0, live 3PM Premier League 4K football & instant WhatsApp setup from £7/mo.`;
+const keywords = "british iptv, iptv uk, united kingdom iptv, best iptv uk, iptv subscription, uk iptv subscription, iptv providers uk, iptv firestick, 4k iptv stream uk, premier league iptv";
 
 const homepageFaqs = [
   {
@@ -71,6 +71,26 @@ const homepageFaqs = [
     <!-- 2. High-Converting Hero Section -->
     <Hero />
 
+    <!-- AI Overview Direct-Answer Summary & Hub Quick Links -->
+    <section class="py-10 bg-[#070B17] border-b border-white/5">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="p-6 sm:p-8 rounded-3xl bg-white/[0.03] border border-blue-500/20">
+          <h2 class="text-lg sm:text-xl font-black text-white mb-2">
+            Why British IPTV Is the #1 United Kingdom IPTV Service ({currentYear})
+          </h2>
+          <p class="text-sm sm:text-base text-gray-300 leading-relaxed">
+            <strong>British IPTV</strong> delivers a dedicated <strong>United Kingdom IPTV</strong> and <strong>IPTV UK</strong> subscription engineered for BT, Sky, Virgin Media, and EE fibre networks. Stream every Saturday 3PM Premier League kickoff, Champions League match, and 4K UHD entertainment channel with Anti-Freeze™ 9.0 stability from £7/month or £47/year — with instant 90-second activation on Amazon Firestick, Samsung, LG, and Apple TV.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-3 text-xs font-bold">
+            <a href="/iptv-subscription-uk/" class="px-3.5 py-1.5 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/30 hover:bg-blue-500/25 transition-colors">UK IPTV Subscription Plans &rarr;</a>
+            <a href="/best-iptv-providers-uk/" class="px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/25 transition-colors">Compare Best IPTV Providers UK &rarr;</a>
+            <a href="/iptv-firestick-uk/" class="px-3.5 py-1.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 hover:bg-amber-500/25 transition-colors">Firestick 4K Setup Hub &rarr;</a>
+            <a href="/free-iptv-trial-uk/" class="px-3.5 py-1.5 rounded-full bg-red-500/15 text-red-300 border border-red-500/30 hover:bg-red-500/25 transition-colors">Free 24H UK Trial &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3. Real Live Scores Infinite Loop Carousel (Click cards -> /livescore Match Center) -->
     <LiveScores />
 
@@ -96,7 +116,7 @@ const homepageFaqs = [
     <CitiesList />
 
     <!-- 11. FAQ Accordion (100% Synced to Server-Side FAQPage JSON-LD Schema) -->
-    <FAQSection />
+    <FAQSection faqs={homepageFaqs} />
 
     <!-- 12. 24/7 Technical Support & WhatsApp Instant Routing Form -->
     <ContactForm />

@@ -2,18 +2,22 @@ const currentYear = new Date().getFullYear();
 
 export const guides = [
   { 
-    slug: "setup-iptv-firestick", 
-    title: "How to setup IPTV on Firestick", 
-    image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
-    excerpt: "Setting up IPTV on a Firestick is incredibly easy. Simply install the Downloader app and fetch your preferred player.",
-    content: "<p>Setting up IPTV on a Firestick is incredibly easy. Simply install the Downloader app, fetch your preferred player like Smarters or Tivimate, and enter your iptvuk credentials.</p>" 
-  },
-  { 
     slug: "tivimate-best-settings", 
-    title: "Best Settings for Tivimate Premium", 
+    title: `TiviMate Best Settings (${currentYear} Buffer-Free 4K UK Config)`, 
     image: "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80",
-    excerpt: "To get the most out of Tivimate with iptvuk, ensure you adjust the buffer size to 'Large' in the playback settings.",
-    content: "<p>To get the most out of Tivimate with iptvuk, ensure you adjust the buffer size to 'Large' in the playback settings and enable AFR (Auto Frame Rate) for smooth sports viewing.</p>" 
+    excerpt: `Stop buffering on Firestick & Android TV in 60 seconds. Copy our tested ${currentYear} TiviMate Premium settings for 4K 60FPS UK sports, Auto Frame Rate, and instant EPG sync.`,
+    content: `<h2>Quick Answer: Best TiviMate Settings for Buffer-Free 4K Sports (${currentYear})</h2>
+<p>For zero-lag 4K and 60FPS Premier League streaming in the UK, set <strong>TiviMate Buffer Size to Small or None</strong> (for fast UK fibre) or <strong>Medium</strong> (for Wi-Fi), enable <strong>Hardware Video Decoder</strong>, switch <strong>Output Format to MPEG-TS</strong> (or HLS if experiencing ISP throttling), and turn on <strong>Auto Frame Rate (AFR)</strong>.</p>
+<h3>Recommended TiviMate Playback Configuration</h3>
+<ul>
+<li><strong>Settings &gt; Playback &gt; Buffer size:</strong> Set to <em>None</em> or <em>Small</em> on Ethernet / 50Mbps+ fibre for instant channel zapping; use <em>Medium</em> on standard Wi-Fi.</li>
+<li><strong>Settings &gt; Playback &gt; Video decoder:</strong> Select <em>Hardware</em> to offload 4K HEVC decoding to your Firestick 4K Max or NVIDIA Shield GPU.</li>
+<li><strong>Settings &gt; Playback &gt; Auto Frame Rate (AFR):</strong> Enable <em>Switch screen refresh rate</em> so 50fps/60fps UK football broadcasts play without motion judder.</li>
+<li><strong>Settings &gt; Playlists &gt; Xtream Codes Parameters &gt; Output format:</strong> Use <em>MPEG-TS</em> for lowest latency, or switch to <em>HLS</em> if your UK ISP throttles live match streams.</li>
+<li><strong>Settings &gt; EPG &gt; Update interval:</strong> Set to <em>Every 12 hours</em> and enable <em>Update on app start</em> so your 7-day UK TV guide stays 100% accurate.</li>
+</ul>
+<h3>Get TiviMate Premium Free with British IPTV</h3>
+<p>Every <a href="/iptv-subscription-uk/">British IPTV 12-Month UK Pass (£47)</a> includes a complimentary premium player license plus 24/7 WhatsApp setup assistance. Want to test these settings first? <a href="/free-iptv-trial-uk/">Claim a free 24-hour UK IPTV trial</a>.</p>` 
   },
   { 
     slug: "fix-iptv-buffering", 
@@ -24,10 +28,26 @@ export const guides = [
   },
   { 
     slug: "best-iptv-apps-smart-tv", 
-    title: "Top 5 IPTV Apps for Smart TVs (Samsung & LG)", 
+    title: `Best IPTV Apps for Samsung & LG Smart TV UK (${currentYear} Tested)`, 
     image: "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=80",
-    excerpt: "For Smart TVs running Tizen (Samsung) or WebOS (LG), the best apps include IBO Player, SET IPTV, and IPTV Smarters Pro.",
-    content: "<p>For Smart TVs running Tizen (Samsung) or WebOS (LG), the best apps include IBO Player, SET IPTV, and IPTV Smarters Pro. These apps are available directly in your TV's app store and seamlessly integrate with our service via a simple MAC address or M3U link setup.</p>" 
+    excerpt: `Looking for the best IPTV app for Samsung Tizen or LG webOS Smart TVs in the UK? Compare IBO Player, IPTV Smarters Pro, and SmartOne with 2-minute setup instructions.`,
+    content: `<h2>Quick Answer: Best IPTV Apps for Samsung &amp; LG Smart TVs (${currentYear})</h2>
+<p>For <strong>Samsung Smart TV (Tizen)</strong> and <strong>LG Smart TV (webOS)</strong> viewers in the UK, the top-performing IPTV players are <strong>IBO Player Pro</strong> (fastest 4K EPG loading), <strong>IPTV Smarters Pro</strong> (free &amp; easy Xtream Codes login), and <strong>SmartOne IPTV</strong>. All three are available directly inside the Samsung Smart Hub and LG Content Store — no external box required.</p>
+<h3>Top 5 Smart TV IPTV Players Compared</h3>
+<ol>
+<li><strong>IBO Player / IBO Player Pro (Best Overall for Samsung &amp; LG):</strong> Ultra-fast channel zapping, clean 4K HDR playback, and zero crashing on large UK channel playlists. <em>Included FREE with British IPTV's 12-Month VIP Pass (£47).</em></li>
+<li><strong>IPTV Smarters Pro (Best Free App):</strong> Available on LG Content Store and Samsung Tizen. Supports direct Xtream Codes API login with separate Live TV, Movies, and Series tabs.</li>
+<li><strong>SmartOne IPTV:</strong> Reliable alternative for older 2018–2021 Samsung and LG models with lightweight memory usage.</li>
+<li><strong>Flix IPTV:</strong> Polished Netflix-style VOD interface with multi-language subtitle support.</li>
+<li><strong>SET IPTV:</strong> Simple MAC-address portal activation ideal for single-TV living room setups.</li>
+</ol>
+<h3>How to Set Up IPTV on Samsung or LG Smart TV in 2 Minutes</h3>
+<ol>
+<li>Open the <strong>Samsung App Store</strong> or <strong>LG Content Store</strong> and install <em>IBO Player</em> or <em>IPTV Smarters Pro</em>.</li>
+<li>Open the app and note your <strong>MAC Address &amp; Device Key</strong> (or choose Xtream Codes API login).</li>
+<li>Message our UK team on WhatsApp for a <a href="/free-iptv-trial-uk/">free 24-hour UK IPTV trial</a> — we load your playlist remotely in under 60 seconds.</li>
+</ol>
+<p>Using an Amazon Fire TV Stick instead? Check our <a href="/iptv-firestick-uk/">IPTV Firestick UK 4K setup hub</a>.</p>` 
   },
   { 
     slug: "catchup-vod-guide", 
@@ -58,25 +78,21 @@ export const guides = [
     content: "<p>Apple users can easily access our service by downloading 'Smarters Player Lite' directly from the App Store. Once downloaded, select 'Login with Xtream Codes API', enter your username, password, and the portal URL provided in your welcome email.</p>" 
   },
   {
-    slug: "best-iptv-service-uk-2026",
-    title: `Best IPTV Service UK ${currentYear}: Comprehensive Guide`,
-    image: "https://images.unsplash.com/photo-1584697964190-7cb8842c335e?auto=format&fit=crop&w=800&q=80",
-    excerpt: `Discover the top IPTV services in the UK for ${currentYear}. Compare channel lists, 4K quality, and reliability for the ultimate streaming experience.`,
-    content: `<h2>Why Choose IPTV in the UK in ${currentYear}?</h2><p>With traditional TV packages becoming increasingly expensive, IPTV offers an incredible alternative. The best IPTV services provide access to thousands of live channels, including premium sports and movies, at a fraction of the cost.</p><h3>What Makes a Great IPTV Provider?</h3><p>When searching for the <strong>best IPTV UK</strong> provider, look for features like 4K streaming, Catch-up TV, EPG (Electronic Program Guide), and anti-freeze technology. IPTVUK provides all these features, ensuring a buffer-free viewing experience.</p>`
-  },
-  {
-    slug: "watch-premier-league-iptv",
-    title: "How to Watch Premier League on IPTV Without Buffering",
-    image: "https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=800&q=80",
-    excerpt: "Learn how to stream live Premier League matches in 4K without lag or buffering issues on your IPTV setup.",
-    content: "<h2>Streaming Football on IPTV</h2><p>Watching live sports like the Premier League requires a stable and fast IPTV connection. Buffering during a crucial match can be frustrating.</p><h3>Tips for Buffer-Free Sports</h3><ul><li><strong>Use Ethernet:</strong> Always connect your TV or Android Box directly to your router via an ethernet cable rather than Wi-Fi.</li><li><strong>Premium Servers:</strong> Ensure your provider uses high-quality load-balanced servers. iptvuk is renowned for its zero-buffering sports streams.</li><li><strong>Adjust Player Settings:</strong> If using Tivimate, increase your buffer size to 'Large'.</li></ul>"
-  },
-  {
     slug: "iptv-vs-sky-glass",
-    title: "IPTV vs Sky Glass: Which is Better for UK Viewers?",
+    title: `Sky Glass IPTV UK (${currentYear}) — IPTV vs Sky Glass Cost & Sports Comparison`,
     image: "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80",
-    excerpt: "A detailed comparison between premium IPTV subscriptions and Sky Glass. Which one offers better value for money in the UK?",
-    content: "<h2>The Streaming Showdown</h2><p>Sky Glass has revolutionized how we think about integrated TVs, but is it the best option for your wallet? Let's compare Sky Glass with a premium <strong>IPTV subscription in the UK</strong>.</p><h3>Cost Comparison</h3><p>Sky Glass ties you into a long-term hardware and software contract, often exceeding £50 a month. In contrast, IPTVUK offers access to more channels, including international options, VOD, and PPV, starting at just a fraction of the price without any long-term hardware lock-in.</p>"
+    excerpt: `Comparing Sky Glass vs a UK IPTV subscription in ${currentYear}? See real annual costs (£1,020+ vs £47/yr), 4K sports coverage, Saturday 3PM football, and how to run IPTV alongside Sky Glass.`,
+    content: `<h2>Quick Answer: British IPTV vs Sky Glass in the UK (${currentYear})</h2>
+<p><strong>Sky Glass</strong> locks UK households into £65–£110/month combined hardware, sports, and UHD packages (£780–£1,320/year) and still blacks out Saturday 3PM Premier League matches. A <strong>British IPTV subscription</strong> costs just <strong>£47/year (£3.91/month)</strong> with zero contracts, full 4K 60FPS sports, Saturday 3PM coverage, and works on any existing TV via a £35 Firestick.</p>
+<h3>Sky Glass vs British IPTV: Side-by-Side Breakdown</h3>
+<ul>
+<li><strong>Annual Cost:</strong> Sky Glass with Sports &amp; UHD averages <strong>£1,020+/year</strong> vs <strong>£47/year</strong> for British IPTV (save £973/year).</li>
+<li><strong>Contract Lock-In:</strong> Sky Glass requires 18–48 month finance &amp; TV commitments. British IPTV has <strong>zero contracts</strong>.</li>
+<li><strong>Saturday 3PM Football:</strong> Blocked on Sky Glass due to Article 48. <strong>100% live in 4K/FHD</strong> on British IPTV.</li>
+<li><strong>Can You Run IPTV on Sky Glass?</strong> Sky Glass runs a locked Entertainment OS that does not allow sideloading IPTV apps natively. However, simply plugging an <strong>Amazon Firestick 4K</strong> into one of Sky Glass's HDMI ports lets you run <a href="/iptv-firestick-uk/">British IPTV in 4K UHD</a> in 2 minutes.</li>
+</ul>
+<h3>Test British IPTV Free for 24 Hours</h3>
+<p>Ready to compare 4K picture quality side-by-side? <a href="/free-iptv-trial-uk/">Activate your free 24-hour UK trial</a> or explore our <a href="/iptv-subscription-uk/">UK IPTV subscription plans from £7/mo</a>.</p>`
   },
   {
     slug: "is-iptv-legal-uk",

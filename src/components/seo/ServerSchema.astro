@@ -4,7 +4,7 @@
 import { currentYear, nextYear } from '../../utils/year';
 
 interface Props {
-  type?: 'home' | 'product' | 'article' | 'city';
+  type?: 'home' | 'product' | 'article' | 'city' | 'page';
   title?: string;
   description?: string;
   url?: string;
@@ -43,6 +43,7 @@ const CITY_GEO: Record<string, { lat: number; lng: number; postalCode: string; r
   Leeds: { lat: 53.8008, lng: -1.5491, postalCode: "LS1 1UR", region: "West Yorkshire" },
   Newcastle: { lat: 54.9783, lng: -1.6178, postalCode: "NE1 1AD", region: "Tyne and Wear" },
   Cardiff: { lat: 51.4816, lng: -3.1791, postalCode: "CF10 1EP", region: "Wales" },
+  Wales: { lat: 52.1307, lng: -3.7837, postalCode: "CF10 1EP", region: "Wales" },
   Belfast: { lat: 54.5973, lng: -5.9301, postalCode: "BT1 5GS", region: "Northern Ireland" }
 };
 
@@ -102,8 +103,13 @@ const organizationSchema: any = {
   ]
 };
 
-// 2. Product & Service Schema with Verified AggregateRating
-const productSchema = {
+// Normalize canonical URL with trailing slash
+const normalizedUrl = url.endsWith('/') ? url : `${url}/`;
+const homeUrl = `${siteUrl}/`;
+
+// 2. Product & Service Schema (ONLY on commercial pages: home, product, city)
+const includeProductSchema = type === 'home' || type === 'product' || type === 'city';
+const productSchema = includeProductSchema ? {
   "@type": "Product",
   "@id": `${siteUrl}/#product`,
   "name": `${title} - British IPTV`,
@@ -162,14 +168,14 @@ const productSchema = {
     "offerCount": "4",
     "priceValidUntil": `${nextYear}-12-31`,
     "availability": "https://schema.org/InStock",
-    "url": url,
+    "url": normalizedUrl,
     "seller": {
       "@id": `${siteUrl}/#organization`
     }
   }
-};
+} : null;
 
-// 3. BreadcrumbList Schema
+// 3. BreadcrumbList Schema (with consistent trailingSlash)
 const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -177,13 +183,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": siteUrl
+      "item": homeUrl
     },
-    ...(url !== siteUrl ? [{
+    ...(normalizedUrl !== homeUrl ? [{
       "@type": "ListItem",
       "position": 2,
       "name": title,
-      "item": url
+      "item": normalizedUrl
     }] : [])
   ]
 };
@@ -219,7 +225,7 @@ const articleSchema = type === 'article' ? {
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": url
+    "@id": normalizedUrl
   }
 } : null;
 
@@ -228,7 +234,7 @@ const schemaGraph = {
   "@context": "https://schema.org",
   "@graph": [
     organizationSchema,
-    productSchema,
+    ...(productSchema ? [productSchema] : []),
     breadcrumbSchema,
     ...(faqSchema ? [faqSchema] : []),
     ...(articleSchema ? [articleSchema] : [])

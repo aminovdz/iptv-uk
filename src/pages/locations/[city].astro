@@ -90,6 +90,13 @@ export function getStaticPaths() {
       broadband: 'Openreach FTTP & Virgin Media Gig1'
     },
     { 
+      slug: 'wales', 
+      name: 'Wales', 
+      county: 'Wales (Nationwide)',
+      clubs: 'Cardiff City, Swansea City, Wrexham & Welsh Rugby',
+      broadband: 'Openreach Full Fibre, Virgin Media & BT FTTP Wales'
+    },
+    { 
       slug: 'belfast', 
       name: 'Belfast', 
       county: 'Northern Ireland',
@@ -256,7 +263,7 @@ const localFaqs = [
     <UserReviewsSection />
 
     <!-- Local FAQs -->
-    <FAQSection />
+    <FAQSection faqs={localFaqs} />
 
     <!-- 24/7 UK Support Contact Form -->
     <ContactForm />

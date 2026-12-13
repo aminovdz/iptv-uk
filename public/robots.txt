@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://britishiptv.pro/sitemap.xml
 Sitemap: https://britishiptv.pro/sitemap-index.xml
-Sitemap: https://britishiptv.pro/sitemap-0.xml

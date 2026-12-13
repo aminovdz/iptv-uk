@@ -1,1 +1,21 @@
 /sitemap.xml /sitemap-0.xml 200
+
+# Consolidate legacy & duplicate landing pages into canonical hubs (301)
+/landing-v2 /watch-premier-league-iptv-uk/ 301
+/landing-v2/ /watch-premier-league-iptv-uk/ 301
+/landing-v3 /iptv-firestick-uk/ 301
+/landing-v3/ /iptv-firestick-uk/ 301
+/iptvuk / 301
+/iptvuk/ / 301
+/sports /livescore/ 301
+/sports/ /livescore/ 301
+
+# Consolidate duplicate competitor comparison routes
+/compare/iptv-uk-vs-:competitor /compare/british-iptv-vs-:competitor/ 301
+/compare/iptv-uk-vs-:competitor/ /compare/british-iptv-vs-:competitor/ 301
+
+# Consolidate duplicate guide slugs
+/guides/setup-iptv-firestick /guides/setup-iptv-firestick-2026/ 301
+/guides/setup-iptv-firestick/ /guides/setup-iptv-firestick-2026/ 301
+/guides/watch-premier-league-iptv /guides/watch-premier-league-iptv-uk/ 301
+/guides/watch-premier-league-iptv/ /guides/watch-premier-league-iptv-uk/ 301

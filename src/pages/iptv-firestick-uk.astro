@@ -1,6 +1,6 @@
 ---
 // src/pages/iptv-firestick-uk.astro
-// Transactional landing page targeting "iptv firestick uk"
+// Consolidated canonical hub targeting "iptv firestick" (KD 2) and "iptv firestick uk"
 import Layout from '../layouts/Layout.astro';
 import StickyHeader from '../components/StickyHeader.astro';
 import Pricing from '../components/Pricing.astro';
@@ -12,18 +12,26 @@ import ContactForm from '../components/ContactForm.astro';
 import Footer from '../components/Footer.astro';
 import { currentYear } from '../utils/year';
 
-const title = `IPTV Firestick UK (${currentYear} Guide & Subscription) | 4K Setup`;
-const description = `⚡ Free 24h Trial • Best IPTV for Amazon Firestick in the UK (${currentYear}). Instant setup on Fire TV Stick 4K & Max with TiviMate & Smarters. Stream buffer-free sports from £7/mo.`;
-const keywords = `iptv firestick uk, best iptv for firestick uk ${currentYear}, setup iptv firestick, tivimate firestick uk, fire tv stick iptv subscription, british iptv firestick`;
+const title = `IPTV Firestick UK (${currentYear} Best 4K Setup & Subscription) | 2-Min Guide`;
+const description = `⚡ Free 24H Trial • Best IPTV for Amazon Firestick in the UK (${currentYear}). Instant 2-minute Downloader setup on Fire TV Stick 4K & Max with TiviMate & Smarters. Save £973/yr — plans from £7/mo.`;
+const keywords = `iptv firestick, iptv firestick uk, best iptv for firestick uk ${currentYear}, setup iptv firestick, tivimate firestick uk, fire tv stick iptv subscription, british iptv firestick`;
 
 const firestickPageFaqs = [
   {
-    question: "Can British IPTV be installed on any Amazon Fire TV Stick?",
-    answer: "Yes, our service is 100% compatible with Fire TV Stick Lite, HD, 4K, 4K Max, and Fire TV Cube. Setup takes less than 2 minutes via Downloader."
+    question: "How do I install British IPTV on an Amazon Firestick in the UK?",
+    answer: "Install the free 'Downloader' app from the Amazon Appstore, enable 'Install unknown apps' in My Fire TV > Developer Options, download TiviMate or IPTV Smarters Pro, and enter the Xtream Codes credentials we send to your WhatsApp within 60 seconds."
   },
   {
-    question: "Which app works best with British IPTV on Firestick?",
-    answer: "We highly recommend TiviMate Premium or IPTV Smarters Pro. Both offer fast remote zapping, a full TV guide (EPG), and seamless 4K video playback."
+    question: "Which Amazon Firestick models are supported?",
+    answer: "British IPTV is 100% compatible with Fire TV Stick Lite, Fire TV Stick HD (all generations), Fire TV Stick 4K, Fire TV Stick 4K Max, and Fire TV Cube."
+  },
+  {
+    question: "Do I need to jailbreak my Firestick to use IPTV?",
+    answer: "No. You never need to jailbreak or root your device. Installing IPTV players uses standard built-in Fire OS developer settings and takes less than 2 minutes."
+  },
+  {
+    question: "Which IPTV app is best for Firestick 4K?",
+    answer: "We recommend TiviMate Premium for its cable-like EPG TV guide and remote zapping speed, or IPTV Smarters Pro for easy VOD browsing. Our 12-Month UK Pass (£47) includes a free premium player license."
   }
 ];
 ---
@@ -39,20 +47,28 @@ const firestickPageFaqs = [
 
   <main class="flex-grow">
     <!-- Firestick Hero -->
-    <section class="relative pt-32 pb-20 bg-gradient-to-b from-[#0B0F19] via-[#050814] to-[#050814] text-white overflow-hidden border-b border-blue-900/40">
+    <section class="relative pt-28 pb-20 bg-gradient-to-b from-[#0B0F19] via-[#050814] to-[#050814] text-white overflow-hidden border-b border-blue-900/40">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-black uppercase tracking-widest mb-6">
-          <span>🔥</span> Optimised for Amazon Fire TV Stick 4K &amp; Max
+          <span>🔥</span> Optimised for Amazon Fire TV Stick 4K &amp; 4K Max ({currentYear})
         </div>
 
         <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-tight">
-          The <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-rose-300 to-red-500">Best IPTV for Firestick in the UK</span> <br class="hidden sm:inline" />
-          Ultra HD 4K &amp; 2-Minute Setup.
+          The <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-rose-300 to-red-500">Best IPTV for Firestick UK</span> <br class="hidden sm:inline" />
+          4K UHD &amp; 2-Minute Setup.
         </h1>
 
         <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-          Transform your Amazon Fire TV into the ultimate 4K streaming device. Anti-Freeze™ 9.0 stability, full electronic TV guide (EPG), live Premier League, and instant WhatsApp support.
+          Turn your Amazon Fire TV Stick into a buffer-free 4K entertainment hub. Stream live UK sports, Saturday 3PM football, and cinema with <strong>Anti-Freeze™ 9.0</strong> and save over £973/year vs legacy cable.
         </p>
+
+        <!-- AI Overview Quick Setup Summary -->
+        <div class="mt-8 max-w-3xl mx-auto text-left p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-amber-400/25 backdrop-blur-md">
+          <p class="text-xs font-black uppercase tracking-widest text-amber-400 mb-2">Quick Setup — IPTV on Firestick ({currentYear})</p>
+          <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+            To run <strong>IPTV on Firestick in the UK</strong>, download the free <em>Downloader</em> app from the Amazon Appstore, install <strong>TiviMate</strong> or <strong>IPTV Smarters Pro</strong>, and log in with your British IPTV Xtream Codes. Full activation takes under 2 minutes with zero jailbreaking required.
+          </p>
+        </div>
 
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a 
@@ -67,7 +83,7 @@ const firestickPageFaqs = [
             rel="noopener noreferrer"
             class="px-7 py-4 rounded-xl bg-[#25D366] text-black font-black text-base hover:bg-[#1fb355] transition-all shadow-lg"
           >
-            Get Instant Firestick Codes on WhatsApp
+            Get Instant Firestick Trial on WhatsApp
           </a>
         </div>
 
@@ -86,11 +102,98 @@ const firestickPageFaqs = [
       </div>
     </section>
 
+    <!-- Merged Cable Savings Calculator Table (Consolidated from legacy landing-v3) -->
+    <section class="py-16 bg-[#070B17] border-b border-white/5">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            Cut the Cord on Firestick &amp; Save £973/Year
+          </h2>
+          <p class="mt-2 text-sm text-gray-400">
+            Compare standard UK cable &amp; satellite bundles with British IPTV on your existing Amazon Fire TV Stick.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-[#0C1222] border border-white/10 overflow-hidden shadow-2xl">
+          <div class="grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-white/10 text-center">
+            <div class="p-6 sm:p-8 bg-white/[0.01]">
+              <span class="text-xs font-bold text-gray-400 uppercase tracking-wider block mb-1">Standard UK Cable Bundle</span>
+              <span class="text-3xl sm:text-4xl font-black text-red-400 block">£85 / mo</span>
+              <span class="text-xs text-gray-500 block mt-1">£1,020 per year</span>
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-gray-400 text-left">
+                <li class="flex items-center gap-2">❌ 18 or 24-month lock-in contract</li>
+                <li class="flex items-center gap-2">❌ Extra £35/mo for sports add-ons</li>
+                <li class="flex items-center gap-2">❌ Hardware &amp; box rental fees</li>
+                <li class="flex items-center gap-2">❌ Annual mid-contract price hikes</li>
+                <li class="flex items-center gap-2">❌ Saturday 3PM match blackouts</li>
+              </ul>
+            </div>
+
+            <div class="p-6 sm:p-8 bg-gradient-to-b from-blue-950/30 to-emerald-950/20 relative">
+              <div class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] font-black uppercase">
+                Best Choice
+              </div>
+              <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">British IPTV 12-Month Plan</span>
+              <span class="text-3xl sm:text-4xl font-black text-white block">£47 / year</span>
+              <span class="text-xs text-emerald-400 font-semibold block mt-1">Just £3.91 per month</span>
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-gray-200 text-left font-medium">
+                <li class="flex items-center gap-2">✅ ZERO contracts — cancel anytime</li>
+                <li class="flex items-center gap-2">✅ All live sports &amp; PPV included</li>
+                <li class="flex items-center gap-2">✅ Runs natively on your Firestick</li>
+                <li class="flex items-center gap-2">✅ Free TiviMate / IBO license included</li>
+                <li class="flex items-center gap-2">✅ 100% 3PM kickoff coverage</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-5 bg-gradient-to-r from-emerald-600 via-teal-600 to-blue-600 text-center text-white font-black text-base sm:text-lg">
+            🎉 Save £973 Every Single Year with British IPTV on Firestick!
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step 2-Minute Firestick Setup Guide -->
+    <section class="py-16 bg-[#050814] border-b border-white/5">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-2">
+          Set Up IPTV on Firestick in 3 Simple Steps
+        </h2>
+        <p class="text-sm text-gray-400 mb-10">
+          Need the full step-by-step screenshots? Read our <a href="/guides/setup-iptv-firestick-2026/" class="text-blue-400 underline hover:text-white">complete Firestick installation guide</a> or our <a href="/guides/tivimate-best-settings/" class="text-blue-400 underline hover:text-white">best TiviMate buffer-free settings</a>.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <span class="text-amber-400 font-mono font-black text-xl">STEP 01</span>
+            <h3 class="text-base font-bold text-white mt-2">Install Downloader &amp; Player</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+              Open the Amazon Appstore on your Firestick, install <strong>Downloader</strong>, and fetch TiviMate or IPTV Smarters Pro in seconds.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <span class="text-amber-400 font-mono font-black text-xl">STEP 02</span>
+            <h3 class="text-base font-bold text-white mt-2">Enter Xtream Codes</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+              Select "Login with Xtream Codes API" and type the server URL, username, and password delivered instantly to your WhatsApp.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#090E1D] border border-white/10">
+            <span class="text-amber-400 font-mono font-black text-xl">STEP 03</span>
+            <h3 class="text-base font-bold text-white mt-2">Stream in 4K UHD 60FPS</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+              Your full UK channel list, 7-day EPG TV guide, and VOD library load automatically with Anti-Freeze™ 9.0 protection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <ProcessSteps />
     <Pricing />
     <SupportedDevices />
     <UserReviewsSection />
-    <FAQSection />
+    <FAQSection faqs={firestickPageFaqs} />
     <ContactForm />
   </main>
 
