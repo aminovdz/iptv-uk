@@ -10,9 +10,21 @@
 /sports /livescore/ 301
 /sports/ /livescore/ 301
 
-# Consolidate duplicate competitor comparison routes
-/compare/iptv-uk-vs-:competitor /compare/british-iptv-vs-:competitor/ 301
-/compare/iptv-uk-vs-:competitor/ /compare/british-iptv-vs-:competitor/ 301
+# Consolidate duplicate competitor comparison routes (explicit paths for Cloudflare Pages)
+/compare/iptv-uk-vs-greatiptv /compare/british-iptv-vs-greatiptv/ 301
+/compare/iptv-uk-vs-greatiptv/ /compare/british-iptv-vs-greatiptv/ 301
+/compare/iptv-uk-vs-wiztv /compare/british-iptv-vs-wiztv/ 301
+/compare/iptv-uk-vs-wiztv/ /compare/british-iptv-vs-wiztv/ 301
+/compare/iptv-uk-vs-iptvuk-cloud /compare/british-iptv-vs-iptvuk-cloud/ 301
+/compare/iptv-uk-vs-iptvuk-cloud/ /compare/british-iptv-vs-iptvuk-cloud/ 301
+/compare/iptv-uk-vs-premium-tv /compare/british-iptv-vs-premium-tv/ 301
+/compare/iptv-uk-vs-premium-tv/ /compare/british-iptv-vs-premium-tv/ 301
+/compare/iptv-uk-vs-bt-tv /compare/british-iptv-vs-bt-tv/ 301
+/compare/iptv-uk-vs-bt-tv/ /compare/british-iptv-vs-bt-tv/ 301
+/compare/iptv-uk-vs-virgin-media /compare/british-iptv-vs-virgin-media/ 301
+/compare/iptv-uk-vs-virgin-media/ /compare/british-iptv-vs-virgin-media/ 301
+/compare/iptv-uk-vs-sky-glass /guides/iptv-vs-sky-glass/ 301
+/compare/iptv-uk-vs-sky-glass/ /guides/iptv-vs-sky-glass/ 301
 
 # Consolidate duplicate guide slugs
 /guides/setup-iptv-firestick /guides/setup-iptv-firestick-2026/ 301

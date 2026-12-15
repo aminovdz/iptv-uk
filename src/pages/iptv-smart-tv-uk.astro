@@ -1,0 +1,150 @@
+---
+// src/pages/iptv-smart-tv-uk.astro
+// Dedicated commercial hub targeting "iptv for samsung smart tv uk", "iptv for lg smart tv uk", and "iptv for smart tv"
+import Layout from '../layouts/Layout.astro';
+import StickyHeader from '../components/StickyHeader.astro';
+import Pricing from '../components/Pricing.astro';
+import ProcessSteps from '../components/ProcessSteps.astro';
+import UserReviewsSection from '../components/UserReviewsSection.astro';
+import FAQSection from '../components/FAQSection.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Footer from '../components/Footer.astro';
+import { currentYear } from '../utils/year';
+
+const title = `IPTV for Smart TV UK (${currentYear}) | Samsung & LG 4K Setup`;
+const description = `⚡ Free 24H Trial • Best IPTV for Samsung Smart TV (Tizen) & LG Smart TV (webOS) in the UK. Zero extra boxes — remote setup on IBO Player & Smarters Pro in 2 mins. Plans from £7/mo.`;
+const keywords = `iptv for samsung smart tv uk, iptv for lg smart tv uk, iptv for smart tv, iptv for samsung tv uk, best iptv app for lg tv, best iptv player for samsung tv, smart tv iptv uk ${currentYear}`;
+
+const smartTvFaqs = [
+  {
+    question: "Which IPTV app is best for Samsung Smart TV (Tizen) in the UK?",
+    answer: "IBO Player Pro and IPTV Smarters Pro are the fastest, most stable apps on the Samsung Smart Hub. IBO Player Pro handles large 4K UK playlists and 7-day EPG guides effortlessly — and a FREE lifetime/annual license is included with our 12-Month VIP Pass (£47)."
+  },
+  {
+    question: "How do I install IPTV on an LG Smart TV (webOS)?",
+    answer: "Open the LG Content Store using your Magic Remote, search for 'IBO Player' or 'IPTV Smarters Pro', install the app, and send your screen's MAC Address & Device Key (or request Xtream Codes) on WhatsApp. Our team remotely uploads your UK channel playlist in under 60 seconds."
+  },
+  {
+    question: "Do I need a Firestick or extra box for my Samsung or LG Smart TV?",
+    answer: "No! All 2018–2026 Samsung Tizen, LG webOS, Sony Google TV, Hisense VIDAA, and Philips Android TVs run British IPTV natively using your standard TV remote with zero extra cables or hardware."
+  },
+  {
+    question: "Can I test British IPTV on my Smart TV before paying?",
+    answer: "Yes. Request a 100% free 24-hour UK test stream via WhatsApp with zero credit card required. We remotely load the trial playlist onto your Samsung or LG TV so you can verify 4K picture quality and Saturday 3PM football stability first."
+  }
+];
+---
+
+<Layout 
+  title={title} 
+  description={description} 
+  keywords={keywords}
+  type="product"
+  faqs={smartTvFaqs}
+>
+  <StickyHeader />
+
+  <main class="flex-grow">
+    <!-- Smart TV Hero -->
+    <section class="relative pt-28 pb-20 bg-gradient-to-b from-[#00102e] via-[#050814] to-[#050814] text-white overflow-hidden border-b border-blue-900/40">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[750px] h-[400px] bg-blue-600/15 blur-[140px] pointer-events-none rounded-full"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300 text-xs font-black uppercase tracking-widest mb-6">
+          <span>📺</span> Samsung Tizen • LG webOS • Sony &amp; Hisense Smart TVs
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-tight">
+          Best <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-emerald-400">IPTV for Smart TV UK</span> <br class="hidden sm:inline" />
+          Samsung &amp; LG 4K Native Setup.
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+          No Firestick or set-top box required. Run <strong>British IPTV</strong> directly on your <strong>Samsung Smart TV</strong> or <strong>LG Smart TV</strong> in true 4K HDR 60FPS with remote MAC activation in under 2 minutes.
+        </p>
+
+        <!-- AI Overview Direct Answer Box -->
+        <div class="mt-8 max-w-3xl mx-auto text-left p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-blue-400/25 backdrop-blur-md">
+          <p class="text-xs font-black uppercase tracking-widest text-blue-300 mb-2">Quick Setup — Samsung &amp; LG Smart TV IPTV ({currentYear})</p>
+          <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+            To set up <strong>IPTV on a Samsung or LG Smart TV in the UK</strong>, install <strong>IBO Player</strong> or <strong>IPTV Smarters Pro</strong> from the Samsung Smart Hub or LG Content Store, then send your app's MAC address to British IPTV on WhatsApp for instant remote playlist activation — with a free 24-hour trial available.
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a 
+            href="#pricing" 
+            class="px-8 py-4 rounded-xl bg-gradient-to-r from-red-600 to-blue-600 text-white font-black text-base hover:from-red-500 hover:to-blue-500 transition-all shadow-xl shadow-red-500/25"
+          >
+            Get Smart TV Pass (£47/Yr + Free IBO) &rarr;
+          </a>
+          <a 
+            href="https://wa.me/213550592200?text=Hello%20British%20IPTV!%20I%20want%20a%20free%2024h%20trial%20for%20my%20Samsung%2FLG%20Smart%20TV." 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="px-7 py-4 rounded-xl bg-[#25D366] text-black font-black text-base hover:bg-[#1fb355] transition-all shadow-lg"
+          >
+            Remote Smart TV Trial on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Samsung vs LG Setup Matrix -->
+    <section class="py-16 bg-[#070B17] border-b border-white/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+            2-Minute Setup for Every UK Smart TV Brand
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-gray-400">
+            Want a full comparison of all 5 Smart TV players? Read our <a href="/guides/best-iptv-apps-smart-tv/" class="text-blue-400 underline hover:text-white">Samsung &amp; LG IPTV apps comparison guide</a>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 sm:p-8 rounded-2xl bg-[#0B1121] border border-white/10">
+            <span class="text-xs font-black uppercase tracking-wider text-blue-400">Samsung Tizen OS</span>
+            <h3 class="text-xl font-black text-white mt-2 mb-3">Samsung Smart TV UK</h3>
+            <ol class="space-y-2.5 text-sm text-gray-300 list-decimal list-inside">
+              <li>Open <strong>Samsung Smart Hub &gt; Apps</strong>.</li>
+              <li>Install <strong>IBO Player</strong> or <strong>SmartOne IPTV</strong>.</li>
+              <li>Send your on-screen <strong>MAC &amp; Key</strong> via WhatsApp.</li>
+              <li>Restart app — all UK 4K channels &amp; EPG load automatically.</li>
+            </ol>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-2xl bg-[#0B1121] border border-white/10">
+            <span class="text-xs font-black uppercase tracking-wider text-rose-400">LG webOS</span>
+            <h3 class="text-xl font-black text-white mt-2 mb-3">LG Smart TV UK</h3>
+            <ol class="space-y-2.5 text-sm text-gray-300 list-decimal list-inside">
+              <li>Open the <strong>LG Content Store</strong>.</li>
+              <li>Install <strong>IPTV Smarters Pro</strong> or <strong>IBO Player</strong>.</li>
+              <li>Log in via <strong>Xtream Codes</strong> or remote MAC upload.</li>
+              <li>Enjoy 60FPS sports directly with your LG Magic Remote.</li>
+            </ol>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-2xl bg-[#0B1121] border border-white/10">
+            <span class="text-xs font-black uppercase tracking-wider text-emerald-400">Android / Google TV &amp; Sky Glass</span>
+            <h3 class="text-xl font-black text-white mt-2 mb-3">Sony, Philips, TCL &amp; Sky Glass</h3>
+            <p class="text-sm text-gray-300 leading-relaxed mb-3">
+              Sony, Philips, and TCL Google TVs support <strong>TiviMate Premium</strong> straight from Google Play.
+            </p>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Own a Sky Glass TV? See our <a href="/guides/iptv-vs-sky-glass/" class="text-blue-400 underline hover:text-white">Sky Glass IPTV setup &amp; cost guide</a> or <a href="/iptv-firestick-uk/" class="text-blue-400 underline hover:text-white">Firestick 4K hub</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <ProcessSteps />
+    <Pricing />
+    <UserReviewsSection />
+    <FAQSection faqs={smartTvFaqs} />
+    <ContactForm />
+  </main>
+
+  <Footer />
+</Layout>

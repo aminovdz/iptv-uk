@@ -44,7 +44,8 @@ const CITY_GEO: Record<string, { lat: number; lng: number; postalCode: string; r
   Newcastle: { lat: 54.9783, lng: -1.6178, postalCode: "NE1 1AD", region: "Tyne and Wear" },
   Cardiff: { lat: 51.4816, lng: -3.1791, postalCode: "CF10 1EP", region: "Wales" },
   Wales: { lat: 52.1307, lng: -3.7837, postalCode: "CF10 1EP", region: "Wales" },
-  Belfast: { lat: 54.5973, lng: -5.9301, postalCode: "BT1 5GS", region: "Northern Ireland" }
+  Belfast: { lat: 54.5973, lng: -5.9301, postalCode: "BT1 5GS", region: "Northern Ireland" },
+  "Northern Ireland": { lat: 54.7877, lng: -6.4923, postalCode: "BT1 5GS", region: "Northern Ireland" }
 };
 
 const cityData = cityName ? CITY_GEO[cityName] : null;

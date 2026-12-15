@@ -24,7 +24,8 @@ export function getStaticPaths() {
       name: 'London', 
       county: 'Greater London',
       clubs: 'Arsenal, Chelsea, Tottenham & West Ham',
-      broadband: 'Hyperoptic, BT Full Fibre & Community Fibre'
+      broadband: 'Hyperoptic, BT Full Fibre & Community Fibre',
+      seoTitle: `IPTV London (${currentYear}) | 4K Premier League & Free 24H Trial`
     },
     { 
       slug: 'birmingham', 
@@ -38,7 +39,8 @@ export function getStaticPaths() {
       name: 'Manchester', 
       county: 'Greater Manchester',
       clubs: 'Manchester City & Manchester United',
-      broadband: 'CityFibre, Virgin Media & BT FTTP'
+      broadband: 'CityFibre, Virgin Media & BT FTTP',
+      seoTitle: `IPTV Manchester (${currentYear}) | Man City, Utd & 4K Free Trial`
     },
     { 
       slug: 'edinburgh', 
@@ -59,14 +61,17 @@ export function getStaticPaths() {
       name: 'Scotland', 
       county: 'Scotland (Nationwide)',
       clubs: 'Celtic, Rangers, Aberdeen & Hearts',
-      broadband: 'Virgin Media, Openreach FTTP & CityFibre Scotland'
+      broadband: 'Virgin Media, Openreach FTTP & CityFibre Scotland',
+      seoTitle: `IPTV Scotland (${currentYear}) | Celtic, Rangers & 4K UK Sports`,
+      seoDescription: `⚡ Free 24H Trial • #1 IPTV Scotland provider for Scottish Premiership, Celtic & Rangers, 3PM football & 4K UK TV. Zero buffering on Virgin, BT & CityFibre from £7/mo.`
     },
     { 
       slug: 'glasgow', 
       name: 'Glasgow', 
       county: 'Greater Glasgow & Clyde',
       clubs: 'Rangers & Celtic (The Old Firm)',
-      broadband: 'Virgin Media Gig1, Hyperoptic & CityFibre'
+      broadband: 'Virgin Media Gig1, Hyperoptic & CityFibre',
+      seoTitle: `IPTV Glasgow (${currentYear}) | Old Firm, 4K Sports & Free Trial`
     },
     { 
       slug: 'leeds', 
@@ -102,6 +107,15 @@ export function getStaticPaths() {
       county: 'Northern Ireland',
       clubs: 'Linfield & Glentoran',
       broadband: 'Fibrus Full Fibre, Openreach & Virgin Media'
+    },
+    { 
+      slug: 'northern-ireland', 
+      name: 'Northern Ireland', 
+      county: 'Northern Ireland (Nationwide)',
+      clubs: 'Premier League, Irish League, GAA & Ulster Rugby',
+      broadband: 'Fibrus Full Fibre, Openreach FTTP & Virgin Media NI',
+      seoTitle: `IPTV Northern Ireland (${currentYear}) | 4K Sports & Free Trial`,
+      seoDescription: `⚡ Free 24H Trial • Best IPTV in Northern Ireland for 4K Premier League, GAA, Ulster Rugby & UK/Irish TV. Zero buffering on Fibrus, BT & Virgin Media from £7/mo.`
     }
   ];
 
@@ -112,11 +126,11 @@ export function getStaticPaths() {
 }
 
 const { cityInfo } = Astro.props;
-const { name: cityName, county, clubs, broadband } = cityInfo;
+const { name: cityName, county, clubs, broadband, seoTitle, seoDescription } = cityInfo;
 
-const title = `IPTV ${cityName} (${currentYear}) | #1 Best 4K UK Streaming & Sports Provider`;
-const description = `Looking for the best IPTV in ${cityName}? ⚡ Free 24h trial available. Stream 4K live sports, 3PM football & UK channels with zero buffering from £7/mo. Instant activation.`;
-const keywords = `iptv ${cityName.toLowerCase()}, ${cityName.toLowerCase()} iptv, best iptv ${cityName.toLowerCase()}, iptv subscription ${cityName.toLowerCase()}, buy iptv in ${cityName.toLowerCase()}, iptv provider ${cityName.toLowerCase()}, firestick iptv ${cityName.toLowerCase()}`;
+const title = seoTitle || `IPTV ${cityName} (${currentYear}) | 4K Sports & Free 24H Trial`;
+const description = seoDescription || `⚡ Free 24H Trial • Best IPTV in ${cityName} for 4K live sports, 3PM Premier League & UK channels with zero buffering on ${broadband}. Instant WhatsApp setup from £7/mo.`;
+const keywords = `iptv ${cityName.toLowerCase()}, ${cityName.toLowerCase()} iptv, best iptv ${cityName.toLowerCase()}, iptv near me, iptv subscription ${cityName.toLowerCase()}, firestick iptv ${cityName.toLowerCase()}`;
 
 const localFaqs = [
   {

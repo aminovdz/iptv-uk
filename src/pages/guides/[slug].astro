@@ -65,7 +65,15 @@ if (isContent && entry) {
   title = guide.title.replace(yearRegex, String(currentYear));
   description = (guide.excerpt || guide.title).replace(yearRegex, String(currentYear));
   pubDate = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  quickSummary = (guide.quickSummary || "").replace(yearRegex, String(currentYear));
+  faqs = (guide.faqs || []).map((f: { question: string; answer: string }) => ({
+    question: f.question.replace(yearRegex, String(currentYear)),
+    answer: f.answer.replace(yearRegex, String(currentYear))
+  }));
 }
+
+// Keep Desktop SERP title <= ~60 chars to avoid truncation
+const metaTitle = title.length > 48 ? title : `${title} | British IPTV`;
 
 const slug = (isContent && entry ? entry.id : guide?.slug || '').toLowerCase();
 let featuredImage = "/images/hero-4k-streaming.jpg";
@@ -81,7 +89,7 @@ if (slug.includes('firestick')) {
 ---
 
 <Layout 
-  title={`${title} | British IPTV Knowledge Base`} 
+  title={metaTitle} 
   description={description}
   image={featuredImage}
   type="article"
@@ -188,8 +196,15 @@ if (slug.includes('firestick')) {
 
     </article>
 
+    <!-- Synced Visible FAQ Accordion (Matches FAQPage JSON-LD 1:1) -->
+    {faqs.length > 0 && (
+      <div class="mt-16">
+        <FAQSection faqs={faqs} />
+      </div>
+    )}
+
     <!-- Pricing Section -->
-    <div class="mt-20">
+    <div class="mt-16">
       <Pricing />
     </div>
 
