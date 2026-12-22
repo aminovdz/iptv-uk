@@ -1,12 +1,15 @@
 /sitemap.xml /sitemap-0.xml 200
 
+# Redirect root domain to /british-iptv/ homepage (301)
+/ /british-iptv/ 301
+
 # Consolidate legacy & duplicate landing pages into canonical hubs (301)
 /landing-v2 /watch-premier-league-iptv-uk/ 301
 /landing-v2/ /watch-premier-league-iptv-uk/ 301
 /landing-v3 /iptv-firestick-uk/ 301
 /landing-v3/ /iptv-firestick-uk/ 301
-/iptvuk / 301
-/iptvuk/ / 301
+/iptvuk /british-iptv/ 301
+/iptvuk/ /british-iptv/ 301
 /sports /livescore/ 301
 /sports/ /livescore/ 301
 
