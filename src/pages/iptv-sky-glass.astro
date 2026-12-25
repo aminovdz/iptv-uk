@@ -1,0 +1,169 @@
+---
+// src/pages/iptv-sky-glass.astro
+// Commercial Product Hub targeting "iptv sky glass" (KD 0, 140/mo SEMrush + 316 GSC impressions consolidated via 301 from /guides/iptv-vs-sky-glass/)
+import Layout from '../layouts/Layout.astro';
+import StickyHeader from '../components/StickyHeader.astro';
+import Pricing from '../components/Pricing.astro';
+import ProcessSteps from '../components/ProcessSteps.astro';
+import UserReviewsSection from '../components/UserReviewsSection.astro';
+import FAQSection from '../components/FAQSection.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Footer from '../components/Footer.astro';
+import { currentYear } from '../utils/year';
+
+const title = `IPTV Sky Glass UK (${currentYear}) | £47/Yr App & 4K Setup`;
+const description = `⚡ Free 24H Trial • Compare Sky Glass vs British IPTV in ${currentYear}. Save £973/yr (£1,020+ vs £47/yr), run 4K IPTV on your Sky Glass TV in 2 mins, or use Sky Glass-style IPTV players.`;
+const keywords = `iptv sky glass, sky glass iptv, sky glass iptv subscription, best sky glass iptv, skyglass iptv, sky glass iptv app, iptv vs sky glass ${currentYear}`;
+
+const skyGlassFaqs = [
+  {
+    question: "Can I run British IPTV on a Sky Glass TV in the UK?",
+    answer: "Yes! Sky Glass runs a closed Entertainment OS that doesn't allow direct sideloading, so you simply plug an Amazon Fire TV Stick 4K (or Apple TV / Android TV box) into any of Sky Glass's 3 HDMI ports and stream British IPTV in full 4K HDR 60FPS in under 2 minutes."
+  },
+  {
+    question: "Does British IPTV work with the Sky Glass IPTV app theme / EPG layout?",
+    answer: "Yes! Our Xtream Codes API credentials work smoothly with popular Sky Glass–themed IPTV Smarters players, TiviMate Premium, and IBO Player Pro — giving you a sleek, familiar UK TV guide grid without paying £85+/month."
+  },
+  {
+    question: "How much do I save switching from Sky Glass to British IPTV?",
+    answer: "A typical Sky Glass bundle with Sports, Cinema, and UHD costs £85 to £110/month (£1,020 to £1,320/year) on 18–48 month contracts. British IPTV costs £47/year flat (£3.91/month) with zero contracts — saving over £973 every year."
+  },
+  {
+    question: "Does British IPTV include Saturday 3PM Premier League matches that Sky Glass blocks?",
+    answer: "Yes. Due to Article 48 blackout rules, Sky Glass cannot air Saturday 3PM Premier League kickoffs. British IPTV delivers every single Saturday 3PM fixture live in 4K/FHD 60FPS with English commentary."
+  }
+];
+---
+
+<Layout 
+  title={title} 
+  description={description} 
+  keywords={keywords}
+  type="product"
+  faqs={skyGlassFaqs}
+>
+  <StickyHeader />
+
+  <main class="flex-grow">
+    <!-- Sky Glass IPTV Commercial Hero -->
+    <section class="relative pt-28 pb-20 bg-gradient-to-b from-[#00102e] via-[#050814] to-[#050814] text-white overflow-hidden border-b border-blue-900/40">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[780px] h-[420px] bg-blue-600/20 blur-[140px] pointer-events-none rounded-full"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/15 border border-blue-500/35 text-blue-300 text-xs font-black uppercase tracking-widest mb-6">
+          <span>📺</span> Sky Glass TV Compatible &amp; Sky Glass–Style EPG Ready
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-[1.08]">
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-300 to-emerald-400">IPTV Sky Glass UK</span> ({currentYear}) <br class="hidden sm:inline" />
+          4K Sports &amp; TV for £47/Year.
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+          Stop paying £85–£110/month for locked Sky Glass sports &amp; UHD packages. Run <strong>British IPTV</strong> on your <strong>Sky Glass TV</strong> via HDMI or enjoy a sleek <strong>Sky Glass–style IPTV EPG</strong> on Firestick &amp; Smart TVs — with zero 3PM football blackouts.
+        </p>
+
+        <!-- AI Overview Quick Answer Box -->
+        <div class="mt-8 max-w-3xl mx-auto text-left p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-sky-400/30 backdrop-blur-md">
+          <p class="text-xs font-black uppercase tracking-widest text-sky-300 mb-2">Quick Answer — Sky Glass IPTV UK ({currentYear})</p>
+          <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+            <strong>Sky Glass</strong> bundles cost <strong>£780–£1,320/year</strong> on long contracts and block Saturday 3PM football. A <strong>British IPTV subscription</strong> costs <strong>£47/year (£3.91/mo)</strong> with zero contracts, works on any Sky Glass TV via a Firestick plugged into HDMI, and supports Sky Glass–style IPTV EPG themes via Xtream Codes.
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a 
+            href="#pricing" 
+            class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-[#C8102E] to-blue-600 text-white font-black text-base hover:from-red-500 hover:to-blue-500 transition-all shadow-xl shadow-red-900/40"
+          >
+            Switch &amp; Save £973/Yr (£47 Pass) &rarr;
+          </a>
+          <a 
+            href="https://wa.me/213550592200?text=Hi%20British%20IPTV!%20I%20want%20to%20test%20your%20Sky%20Glass%20IPTV%20free%2024H%20trial." 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto px-7 py-4 rounded-xl bg-[#25D366] text-black font-black text-base hover:bg-[#1fb355] transition-all shadow-lg"
+          >
+            Claim Free 24H Trial on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sky Glass vs British IPTV Comparison Table -->
+    <section class="py-16 bg-[#070B17] border-b border-white/5">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+            Sky Glass vs British IPTV: Real {currentYear} UK Comparison
+          </h2>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-white/10 bg-[#0B1121]">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-white/10 bg-white/[0.03] text-xs uppercase tracking-wider text-blue-300">
+                <th class="py-4 px-5 font-black">Feature</th>
+                <th class="py-4 px-5 font-black text-emerald-400">British IPTV</th>
+                <th class="py-4 px-5 font-black text-red-400">Sky Glass (Full Sports + UHD)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5 text-gray-200">
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">Annual Cost</td>
+                <td class="py-4 px-5 text-emerald-400 font-bold">£47 / year (£3.91/mo)</td>
+                <td class="py-4 px-5 text-red-400">£1,020 – £1,320 / year</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">Contract Lock-In</td>
+                <td class="py-4 px-5 text-emerald-400 font-bold">Zero contracts — prepaid</td>
+                <td class="py-4 px-5 text-gray-400">18 – 48 month commitments</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">Saturday 3PM Football</td>
+                <td class="py-4 px-5 text-emerald-400 font-bold">100% Live in 4K / 60FPS</td>
+                <td class="py-4 px-5 text-red-400">Blacked out (Article 48)</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">4K UHD &amp; Cinema VOD</td>
+                <td class="py-4 px-5 text-emerald-400 font-bold">Included + 40,000+ VOD</td>
+                <td class="py-4 px-5 text-gray-400">Extra £6–£18/mo add-ons</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-bold text-white">Sky Glass–Style UI &amp; EPG</td>
+                <td class="py-4 px-5 text-emerald-400 font-bold">Works on TiviMate, IBO &amp; Smarters Sky UI</td>
+                <td class="py-4 px-5 text-gray-300">Locked Entertainment OS</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Two Ways Users Use Sky Glass IPTV -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-6 sm:p-8 rounded-2xl bg-[#0B1121] border border-white/10">
+            <span class="text-xs font-black uppercase tracking-wider text-sky-400">Option 01 • Sky Glass Television</span>
+            <h3 class="text-xl font-black text-white mt-2 mb-3">Run IPTV on Your Sky Glass TV</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">
+              Plug an <a href="/iptv-firestick-uk/" class="text-blue-400 underline hover:text-white">Amazon Firestick 4K</a> into HDMI 1 on your Sky Glass TV, switch input, and stream British IPTV in raw 4K HDR with full Dolby Audio through your Sky Glass built-in soundbar.
+            </p>
+          </div>
+          <div class="p-6 sm:p-8 rounded-2xl bg-[#0B1121] border border-white/10">
+            <span class="text-xs font-black uppercase tracking-wider text-emerald-400">Option 02 • Sky Glass IPTV Theme</span>
+            <h3 class="text-xl font-black text-white mt-2 mb-3">Sky Glass–Style IPTV Interface on Any TV</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">
+              Want the sleek Sky Glass look without buying a Sky TV? Use our instant Xtream Codes login with Sky Glass–themed Smarters players, <strong>TiviMate Premium</strong>, or <strong>IBO Player Pro</strong> on <a href="/iptv-smart-tv-uk/" class="text-blue-400 underline hover:text-white">Samsung &amp; LG Smart TVs</a> or Firestick.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Pricing />
+    <ProcessSteps />
+    <UserReviewsSection />
+    <FAQSection faqs={skyGlassFaqs} />
+    <ContactForm />
+  </main>
+
+  <Footer />
+</Layout>

@@ -15,6 +15,19 @@ import { currentYear } from '../../utils/year';
 export function getStaticPaths() {
   const competitors = [
     { 
+      slug: 'strong-8k-iptv', 
+      name: 'Strong 8K IPTV',
+      type: 'Wholesale Reseller Server (Strong8K)',
+      price: '£55 - £75 / year (varies by reseller)',
+      uptime: '97.2% (reseller-dependent)',
+      support: 'Inconsistent third-party resellers',
+      antiFreeze: 'Generic shared panel routing',
+      sports3pm: 'Frequent UK ISP blocks without VPN',
+      seoTitle: `Strong 8K IPTV Review (${currentYear}) vs British IPTV UK`,
+      seoDescription: `Comparing Strong 8K IPTV (Strong8K) vs British IPTV in the UK? See real 4K sports stability, UK ISP bypass, WhatsApp support & £47/yr pricing with a free 24H test.`,
+      extraKeywords: `strong 8k iptv, strong8k iptv, strong 8k iptv review, strong 8k iptv uk, strong8k alternative`
+    },
+    { 
       slug: 'greatiptv', 
       name: 'Great IPTV',
       type: 'IPTV Provider',
@@ -83,11 +96,11 @@ export function getStaticPaths() {
 }
 
 const { comp } = Astro.props;
-const { name: competitorName, type: compType, price: compPrice, uptime: compUptime, support: compSupport, antiFreeze: compAntiFreeze, sports3pm: compSports3pm } = comp;
+const { name: competitorName, type: compType, price: compPrice, uptime: compUptime, support: compSupport, antiFreeze: compAntiFreeze, sports3pm: compSports3pm, seoTitle, seoDescription, extraKeywords } = comp;
 
-const title = `British IPTV vs ${competitorName} (${currentYear} Comparison) | Which is Best?`;
-const description = `Unbiased comparison: British IPTV vs ${competitorName}. Compare pricing (£47/year vs ${compPrice}), 4K streaming stability, Anti-Freeze tech, and 3PM football coverage.`;
-const keywords = `british iptv vs ${competitorName.toLowerCase()}, ${competitorName.toLowerCase()} review, best alternative to ${competitorName.toLowerCase()}, iptv uk comparison`;
+const title = seoTitle || `British IPTV vs ${competitorName} (${currentYear}) | UK Review`;
+const description = seoDescription || `Unbiased ${currentYear} comparison: British IPTV vs ${competitorName}. Compare pricing (£47/yr vs ${compPrice}), 4K stability, Anti-Freeze™ 9.0, and 3PM football.`;
+const keywords = `${extraKeywords ? extraKeywords + ', ' : ''}british iptv vs ${competitorName.toLowerCase()}, ${competitorName.toLowerCase()} review, best alternative to ${competitorName.toLowerCase()}, iptv uk comparison`;
 
 const compareFaqs = [
   {
@@ -109,7 +122,7 @@ const compareFaqs = [
   title={title} 
   description={description} 
   keywords={keywords}
-  type="article"
+  type="product"
   faqs={compareFaqs}
 >
   <StickyHeader />
@@ -131,6 +144,14 @@ const compareFaqs = [
         <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
           Looking for an honest evaluation? Compare picture resolution, uptime stability, live sports coverage, and annual cost to make the smartest streaming choice.
         </p>
+
+        <!-- AI Overview Quick Verdict -->
+        <div class="mt-8 max-w-3xl mx-auto text-left p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-blue-400/25 backdrop-blur-md">
+          <p class="text-xs font-black uppercase tracking-widest text-blue-300 mb-2">Quick Verdict — British IPTV vs {competitorName} ({currentYear})</p>
+          <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
+            While <strong>{competitorName}</strong> ({compPrice}) suffers from <em>{compSupport.toLowerCase()}</em> and <em>{compSports3pm.toLowerCase()}</em>, <strong>British IPTV</strong> delivers 99.9% UK edge uptime, Anti-Freeze™ 9.0, 24/7 WhatsApp support (&lt;60s), and a free £25 player license for <strong>£47/year</strong> — backed by a free 24-hour side-by-side trial.
+          </p>
+        </div>
 
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a 

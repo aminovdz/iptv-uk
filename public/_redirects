@@ -26,10 +26,12 @@
 /compare/iptv-uk-vs-bt-tv/ /compare/british-iptv-vs-bt-tv/ 301
 /compare/iptv-uk-vs-virgin-media /compare/british-iptv-vs-virgin-media/ 301
 /compare/iptv-uk-vs-virgin-media/ /compare/british-iptv-vs-virgin-media/ 301
-/compare/iptv-uk-vs-sky-glass /guides/iptv-vs-sky-glass/ 301
-/compare/iptv-uk-vs-sky-glass/ /guides/iptv-vs-sky-glass/ 301
+/compare/iptv-uk-vs-sky-glass /iptv-sky-glass/ 301
+/compare/iptv-uk-vs-sky-glass/ /iptv-sky-glass/ 301
 
-# Consolidate duplicate guide slugs
+# Consolidate duplicate guide slugs & upgrade Sky Glass guide to Product Hub
+/guides/iptv-vs-sky-glass /iptv-sky-glass/ 301
+/guides/iptv-vs-sky-glass/ /iptv-sky-glass/ 301
 /guides/setup-iptv-firestick /guides/setup-iptv-firestick-2026/ 301
 /guides/setup-iptv-firestick/ /guides/setup-iptv-firestick-2026/ 301
 /guides/watch-premier-league-iptv /guides/watch-premier-league-iptv-uk/ 301

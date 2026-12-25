@@ -2,6 +2,72 @@ const currentYear = new Date().getFullYear();
 
 export const guides = [
   {
+    slug: "iptv-not-working-fix",
+    title: `IPTV Does Not Work? 5 Fast UK Fixes (${currentYear})`,
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    excerpt: `IPTV not working, black screen, or failed to load playlist in the UK? Follow these 5 proven fixes for Firestick & Smart TVs — or test a live UK Anti-Freeze™ server free for 24h.`,
+    quickSummary: `When IPTV does not work in the UK, fix it in 5 steps: 1) Reboot your router and Firestick/TV for 60 seconds, 2) Check if your subscription expired, 3) Disable BT/Sky/Virgin Web Safe filters or test a VPN, 4) Clear player cache and refresh Xtream Codes, 5) If channels still fail, your provider's server is down — switch to a verified Anti-Freeze™ UK server.`,
+    faqs: [
+      {
+        question: "Why does my IPTV suddenly say 'Playback Error' or black screen?",
+        answer: "Most 'Playback Error' or black screen issues in the UK are caused by either a UK ISP match-day IP block (BT, Sky, Virgin Media), stale player cache, an expired login, or an overloaded cheap reseller server going offline."
+      },
+      {
+        question: "How do I know if my IPTV provider's server is down?",
+        answer: "Test your playlist on mobile 4G/5G hotspot instead of home Wi-Fi. If it works on mobile data, your home ISP is blocking it (fixable via DNS/VPN or Anti-Freeze™ routing). If it still fails on 4G/5G, your provider's server is down."
+      },
+      {
+        question: "Can I test a working UK IPTV server right now to compare?",
+        answer: "Yes! Message British IPTV on WhatsApp for an instant 100% free 24-hour test line (delivered in under 60 seconds) to confirm your Firestick or Smart TV works smoothly."
+      }
+    ],
+    content: `<h2>5 Fast Fixes When Your IPTV Does Not Work</h2>
+<ol>
+<li><strong>Power-Cycle Router &amp; Streaming Device (60 Seconds):</strong> Unplug both your UK broadband hub and your Firestick/Smart TV for one full minute to clear stuck DNS leases and memory leaks.</li>
+<li><strong>Test on Mobile 4G/5G Hotspot:</strong> Connect your Firestick briefly to your phone's mobile data. If channels load instantly, your home broadband ISP (BT, Sky, Virgin Media, EE) is blocking your provider — read our <a href="/guides/stop-isp-blocking-iptv-uk/">UK ISP block bypass guide</a>.</li>
+<li><strong>Clear App Cache &amp; Refresh Playlist:</strong> Open <em>Settings &gt; Applications</em>, choose TiviMate or Smarters, tap <strong>Force Stop &gt; Clear Cache</strong> (never Clear Data), then reload your Xtream Codes playlist.</li>
+<li><strong>Check Broadband Shield / Web Safe Filters:</strong> Log into your BT, Sky, or Virgin Media account and turn off <em>Web Safe / Broadband Shield</em> filters that falsely flag streaming ports.</li>
+<li><strong>Verify If Your Current Provider Shut Down:</strong> Many £15–£25 reseller panels vanish mid-season or freeze every Saturday 3PM kickoff.</li>
+</ol>
+<div style="padding:1.5rem;border-radius:1rem;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);margin:1.5rem 0;">
+<h3>Still Not Working? Your Old Provider May Be Down — Test British IPTV Free (24H)</h3>
+<p>Don't miss tonight's match fighting a dead server. <strong>British IPTV</strong> runs dedicated UK Anti-Freeze™ 9.0 edge nodes with 99.9% uptime and &lt;60s WhatsApp support. <a href="https://wa.me/213550592200?text=Hi%20British%20IPTV!%20My%20old%20IPTV%20stopped%20working%20%E2%80%94%20can%20I%20get%20a%20free%2024H%20test%20stream%3F" target="_blank" rel="noopener noreferrer"><strong>Click here to activate a free 24-hour test on WhatsApp in 60 seconds &rarr;</strong></a> or see our <a href="/12-month-iptv-subscription/">£47 12-Month VIP Pass</a>.</p>
+</div>`
+  },
+  {
+    slug: "how-to-get-iptv-uk",
+    title: `How Do I Get IPTV in the UK? (${currentYear} Beginner Guide)`,
+    image: "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=80",
+    excerpt: `New to IPTV? Learn how to get IPTV in the UK in 3 simple steps: pick your device (Firestick, Samsung/LG TV), claim a free 24H trial, and start watching 4K sports in 2 minutes.`,
+    quickSummary: `To get IPTV in the UK in under 5 minutes: 1) Use an existing Amazon Firestick, Samsung/LG Smart TV, Apple TV, or Android box with 15Mbps+ broadband, 2) Request a free 24-hour trial from a verified UK provider like British IPTV, 3) Install TiviMate, IBO Player, or Smarters Pro and enter your Xtream Codes login.`,
+    faqs: [
+      {
+        question: "What equipment do I need to get IPTV in the UK?",
+        answer: "You only need a 15Mbps+ UK broadband connection and a compatible screen: a Samsung or LG Smart TV (no box needed), an Amazon Fire TV Stick (£35–£55), an Apple TV, an Android TV box, or a phone/laptop."
+      },
+      {
+        question: "How much does it cost to get IPTV in the UK?",
+        answer: "Reliable UK IPTV subscriptions start at £7/month for flexible monthly passes or £47 for a full 12-month VIP pass (£3.91/month, including a free £25 premium player license)."
+      },
+      {
+        question: "Can a complete beginner set up IPTV without technical skills?",
+        answer: "Yes! Setup takes less than 2 minutes, and British IPTV's UK WhatsApp support walks you step-by-step (or loads your Smart TV playlist remotely) at no extra cost."
+      }
+    ],
+    content: `<h2>How to Get IPTV in the UK: 3 Simple Steps</h2>
+<h3>Step 1: Check Your Device &amp; Broadband</h3>
+<p>You don't need a satellite dish or engineer visit. British IPTV runs on devices you already own:</p>
+<ul>
+<li><strong>Amazon Firestick (Most Popular):</strong> See our <a href="/iptv-firestick-uk/">IPTV Firestick UK hub</a>.</li>
+<li><strong>Samsung &amp; LG Smart TVs (Zero Extra Hardware):</strong> See our <a href="/iptv-smart-tv-uk/">Smart TV IPTV UK hub</a>.</li>
+<li><strong>Apple TV, iPhone, Android Box &amp; PC/Mac:</strong> Ready in 2 minutes via official App Store players.</li>
+</ul>
+<h3>Step 2: Test Free for 24 Hours Before Paying</h3>
+<p>Never buy blind. Request a <a href="/free-iptv-trial-uk/">free 24-hour UK IPTV trial</a> on WhatsApp (zero credit card needed) to check 4K sports speed and UK channels on your own television first.</p>
+<h3>Step 3: Choose a Zero-Contract Pass (From £7/Mo or £47/Yr)</h3>
+<p>Once happy with the stream quality, pick a flexible pass on our <a href="/iptv-subscription-uk/">UK IPTV subscription page</a> or lock in maximum savings with our <a href="/12-month-iptv-subscription/">£47 12-Month VIP Pass (+ Free £25 Player)</a>.</p>`
+  },
+  {
     slug: "tivimate-best-settings",
     title: `TiviMate Best Settings (${currentYear} Buffer-Free 4K)`,
     image: "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80",
@@ -74,8 +140,8 @@ export const guides = [
         answer: "Yes! Visit our dedicated Samsung & LG Smart TV IPTV UK hub for 2-minute remote MAC activation without any external box."
       }
     ],
-    content: `<h2>Top 5 Smart TV IPTV Players for UK Viewers</h2>
-<p>Looking for plug-and-play native Smart TV streaming? See our dedicated <a href="/iptv-smart-tv-uk/">IPTV for Samsung &amp; LG Smart TV UK hub</a> or compare the top 5 apps below:</p>
+    content: `<h2>Best IPTV App for Samsung TV &amp; LG Smart TV (${currentYear} Ranked)</h2>
+<p>Looking for plug-and-play native Smart TV streaming? Visit our dedicated <a href="/iptv-smart-tv-uk/">IPTV for Samsung &amp; LG Smart TV UK hub</a> or compare the top 5 apps below:</p>
 <ol>
 <li><strong>IBO Player / IBO Player Pro (Best Overall for Samsung &amp; LG):</strong> Instant 4K HDR playback, smooth UK 7-day EPG, and zero crashes on large playlists. <em>Included FREE with British IPTV's £47 annual pass.</em></li>
 <li><strong>IPTV Smarters Pro (Best Free Player):</strong> Available on LG Content Store and Samsung Tizen with clean Live TV, Movies, and Series tabs.</li>
@@ -103,18 +169,29 @@ export const guides = [
   },
   {
     slug: "vpn-iptv-guide",
-    title: `Do You Need a VPN for IPTV in the UK? (${currentYear})`,
+    title: `IPTV UK with VPN (${currentYear}) — Best Settings & Bypass`,
     image: "https://images.unsplash.com/photo-1563207153-f404bf702a46?auto=format&fit=crop&w=800&q=80",
-    excerpt: `Learn when UK viewers need a VPN for IPTV, best server locations for 4K speeds, and how British IPTV's Anti-Freeze™ 9.0 bypasses ISP blocks automatically.`,
-    quickSummary: `Most British IPTV subscribers do not need a VPN because our Anti-Freeze™ 9.0 dynamic IP rotation bypasses standard UK ISP throttling automatically. If you prefer extra privacy on BT, Sky, or Virgin Media, connect WireGuard to a UK or Netherlands VPN server.`,
-    content: `<h2>When to Use a VPN with UK IPTV</h2>
-<p>Major UK broadband providers occasionally throttle streaming ports during weekend Premier League fixtures. While <strong>British IPTV's Anti-Freeze™ 9.0</strong> automatically rotates edge routes so most households stream smoothly without a VPN, adding a fast WireGuard VPN (such as Surfshark or NordVPN) encrypts your traffic end-to-end.</p>
-<h3>Best VPN Settings for Zero Speed Loss</h3>
+    excerpt: `Using IPTV UK with a VPN in ${currentYear}? See best WireGuard VPN settings for Firestick, fastest UK/EU server locations, and how Anti-Freeze™ 9.0 works with or without a VPN.`,
+    quickSummary: `You can run British IPTV UK with any WireGuard VPN (Surfshark, NordVPN, ExpressVPN) on a UK or Netherlands server for full privacy — though most UK subscribers don't need one because Anti-Freeze™ 9.0 dynamic routing bypasses BT, Sky, and Virgin Media match-day blocks automatically.`,
+    faqs: [
+      {
+        question: "Do I need a VPN to use IPTV in the UK?",
+        answer: "With British IPTV's Anti-Freeze™ 9.0 dynamic IP rotation, most UK households stream smoothly on BT, Sky, Virgin Media, and EE without a VPN. However, our servers are 100% VPN-friendly if you already use Surfshark or NordVPN."
+      },
+      {
+        question: "Which VPN protocol and country are fastest for UK 4K IPTV?",
+        answer: "Always select the WireGuard (or NordLynx) protocol and connect to a nearby UK, Ireland, or Netherlands server to retain 90%+ of your fibre speed for 4K 60FPS football."
+      }
+    ],
+    content: `<h2>Running IPTV UK with a VPN: Best ${currentYear} Configuration</h2>
+<p>Many UK broadband customers pair their <a href="/iptv-subscription-uk/">UK IPTV subscription</a> with a VPN to encrypt streaming traffic and stop ISP bandwidth shaping during weekend Premier League kickoffs. <strong>British IPTV</strong> works cleanly both <em>with</em> a VPN and <em>without</em> one thanks to built-in <strong>Anti-Freeze™ 9.0</strong> dynamic routing.</p>
+<h3>Best VPN Settings for Zero 4K Buffering</h3>
 <ul>
-<li><strong>Protocol:</strong> Always select <em>WireGuard</em> (or NordLynx) — it keeps 90%+ of your fibre speed for 4K UHD streams.</li>
-<li><strong>Server Location:</strong> Pick a nearby <em>UK</em>, <em>Ireland</em>, or <em>Netherlands</em> server for sub-25ms ping.</li>
+<li><strong>Protocol:</strong> Switch from OpenVPN to <em>WireGuard</em> (or NordLynx) — cuts latency in half and keeps 4K HDR smooth.</li>
+<li><strong>Server Location:</strong> Connect to a low-load <em>UK</em>, <em>Ireland</em>, <em>Netherlands</em>, or <em>Switzerland</em> server 10 minutes before kickoff.</li>
+<li><strong>Split Tunneling:</strong> Route only TiviMate or IPTV Smarters through the VPN while keeping BBC iPlayer &amp; UK banking apps direct.</li>
 </ul>
-<p>Experiencing match-day blocks? Read our full <a href="/guides/stop-isp-blocking-iptv-uk/">how to stop UK ISP blocking IPTV guide</a>.</p>`
+<p>Want an Anti-Freeze™ server that stays live on BT, Sky &amp; Virgin Media? <a href="/free-iptv-trial-uk/">Test British IPTV free for 24 hours</a> or read our <a href="/guides/stop-isp-blocking-iptv-uk/">UK ISP blocking fix guide</a>.</p>`
   },
   {
     slug: "internet-speed-4k-iptv",
@@ -156,41 +233,6 @@ export const guides = [
 <li>Tap <strong>Add User</strong> — your Live UK TV, 4K Sports, EPG, and VOD library load within 20 seconds.</li>
 </ol>
 <p>Need credentials to test on your Apple device? <a href="/free-iptv-trial-uk/">Request an instant 24-hour free UK trial</a> or compare <a href="/iptv-subscription-uk/">UK IPTV subscription plans from £7/mo</a>.</p>`
-  },
-  {
-    slug: "iptv-vs-sky-glass",
-    title: `Sky Glass IPTV UK (${currentYear}) — Cost, App & Setup`,
-    image: "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80",
-    excerpt: `Comparing Sky Glass vs UK IPTV in ${currentYear}? See annual costs (£1,020+ vs £47/yr), Sky Glass IPTV app themes, and how to run 4K IPTV on Sky Glass TV in 2 mins.`,
-    quickSummary: `Sky Glass costs £65–£110/month (£780–£1,320/year) on long contracts and blocks Saturday 3PM Premier League matches. British IPTV costs £47/year with zero contracts, full 3PM 4K sports, Sky Glass-style EPG player compatibility, and runs on any Sky Glass TV via a Firestick plugged into HDMI.`,
-    faqs: [
-      {
-        question: "Can you install an IPTV app directly on a Sky Glass TV?",
-        answer: "Sky Glass runs a closed Entertainment OS that blocks sideloading third-party apps. However, plugging an Amazon Fire TV Stick 4K into one of Sky Glass's 3 HDMI ports lets you stream British IPTV in full 4K UHD in under 2 minutes."
-      },
-      {
-        question: "Does British IPTV work with the Sky Glass IPTV theme / Smarters layout?",
-        answer: "Yes! Our Xtream Codes API credentials work seamlessly with popular Sky Glass-style IPTV players, TiviMate Premium, IBO Player Pro, and IPTV Smarters Pro."
-      },
-      {
-        question: "How much do I save switching from Sky Glass to British IPTV?",
-        answer: "A full Sky Glass package with Sports, Cinema, and UHD typically exceeds £85–£110/month (£1,020–£1,320/year). British IPTV's 12-Month UK VIP Pass is £47/year — saving over £973 every year."
-      }
-    ],
-    content: `<h2>Sky Glass vs British IPTV: Real ${currentYear} UK Cost &amp; Feature Breakdown</h2>
-<ul>
-<li><strong>Annual Cost:</strong> Sky Glass with Sports &amp; UHD averages <strong>£1,020+/year</strong> vs <strong>£47/year</strong> for <a href="/iptv-subscription-uk/">British IPTV</a> (save £973/year).</li>
-<li><strong>Contracts:</strong> Sky Glass locks you into 18–48 month finance &amp; TV commitments. British IPTV has <strong>zero contracts</strong>.</li>
-<li><strong>Saturday 3PM Football:</strong> Blocked on Sky Glass under Article 48. <strong>100% live in 4K 60FPS</strong> on British IPTV.</li>
-<li><strong>VOD &amp; Cinema:</strong> Includes 40,000+ movies and series without paying extra add-on fees.</li>
-</ul>
-<h2>Sky Glass IPTV App &amp; Running IPTV on a Sky Glass TV</h2>
-<p>Many UK users searching for <strong>Sky Glass IPTV</strong> want one of two things:</p>
-<ol>
-<li><strong>A Sky Glass–Style IPTV Interface on Firestick/Android:</strong> British IPTV provides instant Xtream Codes login compatible with Sky Glass–themed Smarters players, <strong>TiviMate Premium</strong>, and <strong>IBO Player Pro</strong> — giving you a sleek, familiar UK TV guide grid.</li>
-<li><strong>Watching IPTV on a Sky Glass Television:</strong> Because Sky's built-in OS restricts third-party apps, simply plug a £35 <a href="/iptv-firestick-uk/">Amazon Firestick 4K</a> into HDMI 1 on your Sky Glass TV, switch input, and stream British IPTV in full 4K HDR.</li>
-</ol>
-<p>Want to test our 4K quality side-by-side before cancelling anything? <a href="/free-iptv-trial-uk/">Activate your free 24-hour UK IPTV trial</a> in under 60 seconds.</p>`
   },
   {
     slug: "is-iptv-legal-uk",

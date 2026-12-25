@@ -27,6 +27,8 @@ faqs:
     answer: "No. Jailbreaking is not required. You simply enable 'Install Unknown Apps' in standard Fire TV settings to sideload recognized media player applications like TiviMate or IPTV Smarters."
   - question: "Which Firestick is best for 4K sports streaming?"
     answer: "The Amazon Fire TV Stick 4K Max (2nd Gen) and Fire TV Cube are the best devices due to their quad-core processors, Wi-Fi 6E support, and fast hardware video decoders."
+  - question: "How do I install IPTV Smarters Pro on Firestick?"
+    answer: "Open the Downloader app on your Amazon Fire Stick, type shortcode 78522 (or the official IPTV Smarters APK URL), click Go and Install, then select Login with Xtream Codes API and enter your British IPTV credentials."
   - question: "What is Xtream Codes API?"
     answer: "Xtream Codes API is the most reliable way to log into IPTV apps. Instead of typing long playlist URLs, you enter three simple fields: Server URL, Username, and Password."
 ---
@@ -83,9 +85,12 @@ TiviMate offers the cleanest, fastest TV guide experience in the industry:
 - Type Downloader Shortcode: `272483` (or enter `https://tivimate.com`).
 - Click **Go**, wait for the APK to download, and click **Install**.
 
-### Option B: IPTV Smarters Pro
-- Type Downloader Shortcode: `78522` (or enter `https://firesticktricks.com/smarter`).
-- Click **Go**, download the package, and select **Install**.
+### Option B: IPTV Smarters Pro on Firestick (`iptv smarters firestick`)
+Want the most popular free player on Amazon Fire Stick?
+1. Open **Downloader** and enter shortcode `78522` (or `https://firesticktricks.com/smarter`).
+2. Click **Go**, wait for the APK download to finish, and select **Install**.
+3. Open **IPTV Smarters Pro**, choose **TV** device layout, and click **Login with Xtream Codes API**.
+4. Enter any name (e.g. *British IPTV*), your **Username**, **Password**, and **Server URL** from WhatsApp, then tap **Add User** to load all 4K UK channels & EPG automatically.
 
 ---
 
