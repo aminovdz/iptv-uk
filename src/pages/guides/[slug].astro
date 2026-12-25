@@ -51,7 +51,7 @@ if (isContent && entry) {
   const yearRegex = /\b202[0-9]\b/g;
   title = entry.data.title.replace(yearRegex, String(currentYear));
   description = entry.data.description.replace(yearRegex, String(currentYear));
-  pubDate = entry.data.pubDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  pubDate = entry.data.pubDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).replace(yearRegex, String(currentYear));
   author = entry.data.author || "British IPTV Editorial Team";
   readingTime = entry.data.readingTime || "7 min read";
   quickSummary = (entry.data.quickSummary || "").replace(yearRegex, String(currentYear));

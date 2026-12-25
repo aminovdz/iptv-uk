@@ -5,6 +5,7 @@ import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
 import ExitPopup from '../components/ExitPopup.astro';
 import GroupsPopup from '../components/GroupsPopup.astro';
 import SocialPopup from '../components/SocialPopup.astro';
+import { currentYear } from '../utils/year';
 
 interface Props {
   title: string;
@@ -59,6 +60,31 @@ const {
     <SocialPopup />
     <ExitPopup />
     <GroupsPopup />
+
+    <!-- Auto-sync displayed year with live calendar year on Jan 1 rollover without requiring a rebuild -->
+    <script is:inline define:vars={{ buildYear: String(currentYear) }}>
+      (function () {
+        var liveYear = String(new Date().getFullYear());
+        if (liveYear === buildYear) return;
+        var re = new RegExp('(?<![.\\-/\\d])' + buildYear + '(?![\\-/\\d])', 'g');
+        if (document.title.indexOf(buildYear) !== -1) {
+          document.title = document.title.replace(re, liveYear);
+        }
+        var metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc && metaDesc.content.indexOf(buildYear) !== -1) {
+          metaDesc.content = metaDesc.content.replace(re, liveYear);
+        }
+        var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        var node;
+        while ((node = walker.nextNode())) {
+          var p = node.parentElement;
+          if (!p || p.tagName === 'SCRIPT' || p.tagName === 'STYLE' || p.tagName === 'NOSCRIPT') continue;
+          if (node.nodeValue && node.nodeValue.indexOf(buildYear) !== -1) {
+            node.nodeValue = node.nodeValue.replace(re, liveYear);
+          }
+        }
+      })();
+    </script>
   </body>
 </html>
 
