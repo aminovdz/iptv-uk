@@ -30,6 +30,8 @@
 /compare/iptv-uk-vs-sky-glass/ /iptv-sky-glass/ 301
 /compare/british-iptv-vs-strong-8k-iptv /strong-8k-iptv/ 301
 /compare/british-iptv-vs-strong-8k-iptv/ /strong-8k-iptv/ 301
+/12-month-iptv-subscription /iptv-subscription-12-months/ 301
+/12-month-iptv-subscription/ /iptv-subscription-12-months/ 301
 
 # Consolidate duplicate guide slugs & upgrade Sky Glass guide to Product Hub
 /guides/iptv-vs-sky-glass /iptv-sky-glass/ 301
