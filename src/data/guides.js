@@ -31,7 +31,7 @@ export const guides = [
 </ol>
 <div style="padding:1.5rem;border-radius:1rem;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);margin:1.5rem 0;">
 <h3>Still Not Working? Your Old Provider May Be Down — Test British IPTV Free (24H)</h3>
-<p>Don't miss tonight's match fighting a dead server. <strong>British IPTV</strong> runs dedicated UK Anti-Freeze™ 9.0 edge nodes with 99.9% uptime and &lt;60s WhatsApp support. <a href="https://wa.me/213550592200?text=Hi%20British%20IPTV!%20My%20old%20IPTV%20stopped%20working%20%E2%80%94%20can%20I%20get%20a%20free%2024H%20test%20stream%3F" target="_blank" rel="noopener noreferrer"><strong>Click here to activate a free 24-hour test on WhatsApp in 60 seconds &rarr;</strong></a> or see our <a href="/iptv-subscription-12-months/">£47 12-Month VIP Pass</a>.</p>
+<p>Don't miss tonight's match fighting a dead server. <strong>British IPTV</strong> runs dedicated UK Anti-Freeze™ 9.0 edge nodes with 99.9% uptime and &lt;60s WhatsApp support. <a href="https://wa.me/18036582620?text=Hi%20British%20IPTV!%20My%20old%20IPTV%20stopped%20working%20%E2%80%94%20can%20I%20get%20a%20free%2024H%20test%20stream%3F" target="_blank" rel="noopener noreferrer"><strong>Click here to activate a free 24-hour test on WhatsApp in 60 seconds &rarr;</strong></a> or see our <a href="/iptv-subscription-12-months/">£47 12-Month VIP Pass</a>.</p>
 </div>`
   },
   {

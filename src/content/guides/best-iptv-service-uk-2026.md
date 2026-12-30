@@ -116,4 +116,4 @@ Let's examine real household expenditure over a 24-month timeframe:
 3. **Plug & Stream:** Input your credentials into TiviMate or IPTV Smarters on your Firestick, TV, or phone, and enjoy 4K buffer-free entertainment.
 
 [Claim Your 12-Month Best Value Pass for £47 &rarr;](/#pricing)  
-[Or Test Our Free 24-Hour Matchday Trial on WhatsApp &rarr;](https://wa.me/213550592200?text=Hello%20British%20IPTV!%20I%20read%20your%20guide%20and%20want%20to%20test%20your%20stream.)
+[Or Test Our Free 24-Hour Matchday Trial on WhatsApp &rarr;](https://wa.me/18036582620?text=Hello%20British%20IPTV!%20I%20read%20your%20guide%20and%20want%20to%20test%20your%20stream.)
